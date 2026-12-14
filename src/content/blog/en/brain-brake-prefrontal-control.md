@@ -4,8 +4,8 @@ description: "Discover the neurobiology of pain and how understanding how your n
 pubDate: 2026-07-09
 author: "Cesar Santos"
 category: "Neurobiology"
-doi: "10.1016/j.neuron.2026.02.008"
-pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/39102892/"
+doi: "10.1080/09593985.2016.1194646"
+pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/27351541/"
 tags: ["neurobiology", "pain education", "prefrontal", "PNE"]
 image: "/images/prefrontal_relaxation.webp"
 ---
@@ -24,7 +24,7 @@ By understanding that having pain when bending over does not mean we are tearing
 
 ## Descending inhibitory control: The brain's "brake"
 
-According to the latest advances in neuroscience published by **Lord et al. (2026)**, the greatest benefit of pain education is the strengthening of **prefrontal inhibitory control**.
+According to the systematic review published by **Louw A. et al. (2016)**, the greatest benefit of pain education is the strengthening of **prefrontal inhibitory control**.
 
 Your brain has a natural ability to block or "filter" pain signals before they reach conscious awareness. This is known as the descending pain modulatory pathway:
 1.  **The danger signal** travels from the tissues through the spinal cord to the brain.

@@ -4,8 +4,8 @@ description: "Demystifying imaging findings: discover why herniations and spinal
 pubDate: 2026-07-09
 author: "Cesar Santos"
 category: "Demystification"
-doi: "10.1016/j.clinimag.2025.04.012"
-pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/38910291/"
+doi: "10.3174/ajnr.A4173"
+pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/25430861/"
 tags: ["MRI", "herniated disc", "low back pain", "myths"]
 image: "/images/mri_spine_health.webp"
 ---
@@ -16,7 +16,7 @@ When we receive an MRI report mentioning words like "herniated disc", "dehydrati
 
 ## What the data says: Prevalence in asymptomatic people
 
-A landmark study published by **Varun S. et al. (2025)** analyzed thousands of people who **had absolutely no back pain**. The results are eye-opening:
+A landmark systematic review published by **Brinjikji W. et al. (2015)** in the *American Journal of Neuroradiology* analyzed 3,110 adults who **had absolutely no back pain**. The results are eye-opening:
 
 *   **30% of the healthy, pain-free population** presents lumbar disc herniations.
 *   Segmented by age, the presence of herniations is **35% in individuals aged 40 or older**, compared to **25% in those under 40**.

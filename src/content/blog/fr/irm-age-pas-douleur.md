@@ -4,8 +4,8 @@ description: "Démystifier les résultats de l'imagerie : découvrez pourquoi le
 pubDate: 2026-07-09
 author: "Cesar Santos"
 category: "Démystification"
-doi: "10.1016/j.clinimag.2025.04.012"
-pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/38910291/"
+doi: "10.3174/ajnr.A4173"
+pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/25430861/"
 tags: ["IRM", "hernie discale", "lombalgie", "mythes"]
 image: "/images/mri_spine_health.webp"
 ---
@@ -16,7 +16,7 @@ Lorsque nous recevons un rapport d'IRM mentionnant des mots tels que « hernie d
 
 ## Ce que disent les données : Prévalence chez les asymptomatiques
 
-Une étude clé publiée par **Varun S. et al. (2025)** a analysé des milliers de personnes qui **ne souffraient d'aucun mal de dos**. Les résultats sont révélateurs :
+Une revue systématique de référence publiée par **Brinjikji W. et al. (2015)** dans l'*American Journal of Neuroradiology* a analysé 3 110 adultes qui **ne souffraient d'aucun mal de dos**. Les résultats sont révélateurs :
 
 *   **30 % de la population saine et sans douleur** présente des hernies discales lombaires.
 *   Si nous divisons par âge, la présence de hernies est de **35 % chez les personnes de 40 ans ou plus**, contre **25 % chez les moins de 40 ans**.

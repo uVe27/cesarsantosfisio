@@ -146,7 +146,19 @@ export const routeTranslationMap: Record<string, Record<Locale, string>> = {
 
   'pni-sueno-dolor-persistente': { es: 'pni-sueno-dolor-persistente', en: 'pni-sleep-persistent-pain', fr: 'pni-sommeil-douleur-persistante' },
   'pni-sleep-persistent-pain': { es: 'pni-sueno-dolor-persistente', en: 'pni-sleep-persistent-pain', fr: 'pni-sommeil-douleur-persistante' },
-  'pni-sommeil-douleur-persistante': { es: 'pni-sueno-dolor-persistente', en: 'pni-sleep-persistent-pain', fr: 'pni-sommeil-douleur-persistante' }
+  'pni-sommeil-douleur-persistante': { es: 'pni-sueno-dolor-persistente', en: 'pni-sleep-persistent-pain', fr: 'pni-sommeil-douleur-persistante' },
+
+  'artrosis-rodilla-ejercicio-desgaste': { es: 'artrosis-rodilla-ejercicio-desgaste', en: 'knee-osteoarthritis-exercise-running-myth', fr: 'arthrose-genou-exercice-usure-cartilage' },
+  'knee-osteoarthritis-exercise-running-myth': { es: 'artrosis-rodilla-ejercicio-desgaste', en: 'knee-osteoarthritis-exercise-running-myth', fr: 'arthrose-genou-exercice-usure-cartilage' },
+  'arthrose-genou-exercice-usure-cartilage': { es: 'artrosis-rodilla-ejercicio-desgaste', en: 'knee-osteoarthritis-exercise-running-myth', fr: 'arthrose-genou-exercice-usure-cartilage' },
+
+  'estres-cronico-cortisol-dolor-muscular-pni': { es: 'estres-cronico-cortisol-dolor-muscular-pni', en: 'chronic-stress-cortisol-muscle-pain-pni', fr: 'stress-chronique-cortisol-douleur-musculaire-pni' },
+  'chronic-stress-cortisol-muscle-pain-pni': { es: 'estres-cronico-cortisol-dolor-muscular-pni', en: 'chronic-stress-cortisol-muscle-pain-pni', fr: 'stress-chronique-cortisol-douleur-musculaire-pni' },
+  'stress-chronique-cortisol-douleur-musculaire-pni': { es: 'estres-cronico-cortisol-dolor-muscular-pni', en: 'chronic-stress-cortisol-muscle-pain-pni', fr: 'stress-chronique-cortisol-douleur-musculaire-pni' },
+
+  'dolor-hombro-manguito-rotador-cirugia-ejercicio': { es: 'dolor-hombro-manguito-rotador-cirugia-ejercicio', en: 'shoulder-rotator-cuff-pain-surgery-vs-exercise', fr: 'douleur-epaule-coiffe-rotateurs-chirurgie-exercice' },
+  'shoulder-rotator-cuff-pain-surgery-vs-exercise': { es: 'dolor-hombro-manguito-rotador-cirugia-ejercicio', en: 'shoulder-rotator-cuff-pain-surgery-vs-exercise', fr: 'douleur-epaule-coiffe-rotateurs-chirurgie-exercice' },
+  'douleur-epaule-coiffe-rotateurs-chirurgie-exercice': { es: 'dolor-hombro-manguito-rotador-cirugia-ejercicio', en: 'shoulder-rotator-cuff-pain-surgery-vs-exercise', fr: 'douleur-epaule-coiffe-rotateurs-chirurgie-exercice' }
 };
 
 export function getLocalizedPath(path: string, locale: Locale): string {

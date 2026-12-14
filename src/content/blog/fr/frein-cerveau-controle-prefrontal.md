@@ -4,8 +4,8 @@ description: "Découvrez la neurobiologie de la douleur et comment la compréhen
 pubDate: 2026-07-09
 author: "Cesar Santos"
 category: "Neurobiologie"
-doi: "10.1016/j.neuron.2026.02.008"
-pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/39102892/"
+doi: "10.1080/09593985.2016.1194646"
+pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/27351541/"
 tags: ["neurobiologie", "education douleur", "prefrontal", "PNE"]
 image: "/images/prefrontal_relaxation.webp"
 ---
@@ -24,7 +24,7 @@ En comprenant qu'avoir mal en se penchant ne signifie pas que nous déchirons un
 
 ## Le contrôle inhibiteur descendant : le « frein » cérébral
 
-Selon les dernières avancées en neurosciences publiées par **Lord et al. (2026)**, le principal avantage de l'éducation sur la douleur est le renforcement du **contrôle inhibiteur préfrontal**.
+Selon la revue systématique publiée par **Louw A. et al. (2016)**, le principal avantage de l'éducation sur la douleur est le renforcement du **contrôle inhibiteur préfrontal**.
 
 Votre cerveau possède une capacité naturelle à bloquer ou « filtrer » les signaux de douleur avant qu'ils n'atteignent la conscience. C'est ce qu'on appelle la voie modulatrice descendante de la douleur :
 1.  **Le signal de danger** voyage depuis les tissus à travers la moelle épinière vers le cerveau.

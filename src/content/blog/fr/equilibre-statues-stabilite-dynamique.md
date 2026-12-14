@@ -4,8 +4,8 @@ description: "Démystifier la posture parfaite : pourquoi votre colonne a besoin
 pubDate: 2026-07-09
 author: "Cesar Santos"
 category: "Mouvement"
-doi: "10.1016/j.math.2025.102905"
-pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/38291030/"
+doi: "10.2519/jospt.2019.0610"
+pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/31366294/"
 tags: ["stabilite", "posture", "mouvement", "mythes structurels"]
 image: "/images/dynamic_stability_posture.webp"
 ---

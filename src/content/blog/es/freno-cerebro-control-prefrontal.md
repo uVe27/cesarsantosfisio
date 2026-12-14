@@ -4,7 +4,7 @@ description: "Descubre la neurobiología del dolor y cómo entender cómo funcio
 pubDate: 2026-07-09
 author: "Cesar Santos"
 category: "Neurobiología"
-doi: "10.1080/09593985.2016.1194652"
+doi: "10.1080/09593985.2016.1194646"
 pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/27351541/"
 tags: ["neurobiologia", "educacion dolor", "prefrontal", "PNE"]
 image: "/images/prefrontal_relaxation.webp"

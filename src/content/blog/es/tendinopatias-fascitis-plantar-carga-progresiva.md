@@ -5,7 +5,7 @@ pubDate: 2026-11-04
 author: "Cesar Santos"
 category: "Tendón y Carga"
 doi: "10.1111/sms.12313"
-pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/25142601/"
+pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/25145882/"
 tags: ["fascitis plantar", "tendinopatías", "fuerza", "carga progresiva"]
 image: "/images/tendon_progressive_loading.webp"
 ---

@@ -4,8 +4,8 @@ description: "Demystifying perfect posture: why your spine needs movement variab
 pubDate: 2026-07-09
 author: "Cesar Santos"
 category: "Movement"
-doi: "10.1016/j.math.2025.102905"
-pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/38291030/"
+doi: "10.2519/jospt.2019.0610"
+pubmedUrl: "https://pubmed.ncbi.nlm.nih.gov/31366294/"
 tags: ["stability", "posture", "movement", "structural myths"]
 image: "/images/dynamic_stability_posture.webp"
 ---
