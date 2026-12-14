@@ -1100,20 +1100,15 @@ a:hover {
   }
 }
 
-.section-header-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.carousel-controls {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+.articles-carousel-shell {
+  position: relative;
 }
 
 .carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
   width: 44px;
   height: 44px;
   display: inline-flex;
@@ -1123,36 +1118,73 @@ a:hover {
   border: 1px solid var(--border-strong);
   background-color: var(--bg-color);
   color: var(--text-color);
+  box-shadow: 0 4px 14px rgba(31, 43, 49, 0.12);
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, opacity 0.2s ease, transform 0.2s var(--ease-out-expo);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carousel-btn-prev {
+  left: -20px;
+}
+
+.carousel-btn-next {
+  right: -20px;
 }
 
 .carousel-btn:hover:not(:disabled) {
   border-color: var(--color-secondary);
-  color: var(--color-secondary);
-  background-color: rgba(44, 91, 95, 0.07);
-  transform: translateY(-1px);
+  color: #ffffff;
+  background-color: var(--color-secondary);
+  box-shadow: 0 6px 18px rgba(44, 91, 95, 0.22);
 }
 
 .carousel-btn:active:not(:disabled) {
-  transform: scale(0.96);
+  transform: translateY(-50%) scale(0.96);
 }
 
 .carousel-btn:disabled {
-  opacity: 0.36;
+  opacity: 0.26;
   cursor: not-allowed;
+  box-shadow: none;
 }
 
 .dark .carousel-btn {
   background-color: var(--bg-card);
   color: var(--text-color);
   border-color: var(--border-strong);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
 }
 
 .dark .carousel-btn:hover:not(:disabled) {
-  border-color: #89ccd3;
-  color: #89ccd3;
-  background-color: rgba(104, 176, 183, 0.14);
+  border-color: #68b0b7;
+  color: #0b1518;
+  background-color: #68b0b7;
+}
+
+@media (max-width: 1180px) {
+  .carousel-btn-prev {
+    left: 8px;
+  }
+
+  .carousel-btn-next {
+    right: 8px;
+  }
+}
+
+@media (max-width: 640px) {
+  .carousel-btn {
+    width: 38px;
+    height: 38px;
+    top: 34%;
+  }
+
+  .carousel-btn-prev {
+    left: 6px;
+  }
+
+  .carousel-btn-next {
+    right: 6px;
+  }
 }
 
 .articles-carousel-track {
