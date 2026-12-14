@@ -22,9 +22,9 @@ En 2017, **Alentorn-Geli et al.** ont publié dans le *Journal of Orthopaedic & 
 
 Les chiffres vont à l'encontre de l'intuition courante :
 
-* **Coureurs récréatifs :** seulement **3,5 %** présentaient une arthrose de la hanche ou du genou.
-* **Personnes sédentaires :** la prévalence atteignait **10,2 %**, soit près du triple par rapport aux coureurs amateurs.
-* **Coureurs de compétition (volumes extrêmes) :** le taux montait à **13,3 %**.
+* Chez les coureurs récréatifs, seulement **3,5 %** présentaient une arthrose de la hanche ou du genou.
+* Chez les personnes sédentaires, la prévalence atteignait **10,2 %**, soit près du triple par rapport aux coureurs amateurs.
+* Chez les coureurs de compétition soumis à des volumes extrêmes, le taux montait à **13,3 %**.
 
 Sur le plan biologique, cette courbe en U est cohérente. L'inactivité prolongée comme la surcharge extrême sans récupération fragilisent l'articulation, tandis qu'une activité régulière et modérée protège le genou.
 
@@ -40,9 +40,9 @@ Le cartilage qui recouvre le genou et la hanche ne possède pas de vaisseaux san
 
 Observer des signes d'arthrose à la radiographie ne condamne personne à l'immobilité. Les recommandations cliniques internationales placent le renforcement musculaire progressif et l'activité aérobie dosée en première ligne.
 
-* **Renforcer les membres inférieurs :** des quadriceps, ischio-jambiers et fessiers plus forts répartissent mieux les contraintes à chaque pas.
-* **Progresser par paliers :** les poussées douloureuses surviennent le plus souvent après une hausse brutale du volume plutôt qu'avec une routine régulière.
-* **Utiliser le repère des 24 heures :** une gêne légère et tolérable pendant l'effort (jusqu'à 3 sur 10) qui s'estompe le lendemain matin indique une charge bien tolérée.
+* Renforcez les quadriceps, les ischio-jambiers et les fessiers pour mieux répartir les contraintes à chaque pas.
+* Augmentez le volume par paliers, car les poussées douloureuses suivent le plus souvent une hausse brutale d'effort.
+* Utilisez le repère des 24 heures : une gêne légère et tolérable pendant l'effort (jusqu'à 3 sur 10) qui s'estompe le lendemain matin indique une charge bien tolérée.
 
 Un mouvement bien dosé garde vos articulations lubrifiées, résistantes et fonctionnelles au fil des années.
 

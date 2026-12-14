@@ -33,10 +33,10 @@ Si el tendón del supraespinoso y el resto del manguito rotador han perdido tole
 
 El abordaje conservador basado en evidencia apuesta por devolver capacidad al hombro paso a paso:
 
-1. **Calmar la irritabilidad inicial:** reducir temporalmente los gestos repetitivos por encima de la cabeza que disparan el dolor agudo, manteniendo el resto de movimientos sin inmovilizar el brazo.
-2. **Fortalecer el manguito rotador:** ejercicios controlados de rotación externa, rotación interna y elevación en rangos tolerables con bandas elásticas o mancuernas ligeras.
-3. **Trabajar la escápula y la columna torácica:** un hombro se mueve mejor cuando la zona dorsal tiene buena extensión y la musculatura escapular ofrece una base estable.
-4. **Respetar los tiempos biológicos:** el tejido tendinoso tarda entre 12 y 16 semanas de trabajo constante en remodelarse. Abandonar a la tercera semana suele explicar la mayoría de los falsos fracasos del tratamiento conservador.
+1. Reduce temporalmente los gestos repetitivos por encima de la cabeza que disparan el dolor agudo, manteniendo el resto de movimientos diarios sin inmovilizar el brazo.
+2. Fortalece el manguito rotador con ejercicios controlados de rotación externa, rotación interna y elevación en rangos tolerables usando bandas elásticas o mancuernas ligeras.
+3. Mejora la extensión de la columna torácica y el control de la escápula para que el brazo se mueva sobre una base estable.
+4. Respeta los tiempos biológicos del tendón: suele tardar entre 12 y 16 semanas de trabajo constante en remodelarse, y abandonar a la tercera semana explica la mayoría de los falsos fracasos del tratamiento conservador.
 
 Antes de plantearte una cirugía por dolor subacromial no traumático, merece la pena completar un programa estructurado de fuerza progresiva con seguimiento profesional.
 

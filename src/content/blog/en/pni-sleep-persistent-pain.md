@@ -25,7 +25,7 @@ Their central takeaway challenged standard assumptions: across longitudinal and 
 **Clinical Psychoneuroimmunology (PNI)** examines how the nervous, immune, and endocrine systems communicate continuously. Restorative sleep sits right at the intersection of all three:
 
 1. Disrupted sleep blunts endogenous pain-inhibitory pathways, reducing the central nervous system's natural capacity to dampen incoming discomfort signals.
-2. Sleep loss elevates circulating pro-inflammatory mediators, leaving peripheral receptors in muscles and joints more reactive to normal everyday loads.
+2. Sleep loss raises circulating pro-inflammatory mediators, leaving peripheral receptors in muscles and joints more reactive to normal everyday loads.
 3. Poor recovery keeps autonomic arousal higher the next day, increasing baseline muscle guarding and perceived fatigue.
 
 ## Looking beyond the painful tissue alone

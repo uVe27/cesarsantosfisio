@@ -22,9 +22,9 @@ En una revisión de referencia publicada en *Physical Therapy*, **Hannibal y Bis
 
 En situaciones agudas, el estrés cumple una función útil: el eje hipotálamo-hipófisis-adrenal libera cortisol y adrenalina para movilizar energía y, en un primer momento, frenar la inflamación y amortiguar el dolor. El problema aparece cuando esa alarma permanece encendida durante meses.
 
-1. **Resistencia al cortisol:** tras una exposición prolongada, las células inmunitarias pierden sensibilidad a los receptores de glucocorticoides. El cortisol sigue circulando, pero deja de frenar eficazmente la respuesta inflamatoria.
-2. **Inflamación de bajo grado:** al fallar ese freno natural, aumentan las citoquinas proinflamatorias que irritan las terminaciones nerviosas y bajan el umbral de dolor en músculos y articulaciones.
-3. **Tono muscular defensivo:** el sistema nervioso simpático mantiene una contracción basal continua en la cintura escapular, el cuello y la musculatura paravertebral, favoreciendo la fatiga local y la sensación constante de rigidez.
+1. Tras una exposición prolongada al estrés, las células inmunitarias pierden sensibilidad a los receptores de glucocorticoides (resistencia al cortisol), y esta hormona deja de frenar eficazmente la respuesta inflamatoria.
+2. Al fallar ese freno natural, aumentan las citoquinas proinflamatorias que mantienen una inflamación de bajo grado, irritan las terminaciones nerviosas y bajan el umbral de dolor en músculos y articulaciones.
+3. El sistema nervioso simpático sostiene además una contracción basal continua en trapecios, cuello y musculatura paravertebral, favoreciendo la fatiga local y la sensación constante de rigidez.
 
 ## Por qué la fisioterapia integrativa mira más allá del músculo
 
@@ -34,9 +34,9 @@ Al combinar el trabajo físico con medidas de regulación del sistema nervioso a
 
 ## Tres palancas cotidianas para regular el eje del estrés
 
-* **Respiración lenta con exhalación prolongada:** dedicar cinco minutos al día a exhalar más lento de lo que inhalas (por ejemplo, inhalar en 4 segundos y exhalar en 6) estimula el nervio vago y reduce el tono simpático.
-* **Pausas activas breves entre bloques de trabajo:** caminar cinco minutos o movilizar hombros y columna torácica corta la señal de alerta mantenida mejor que esperar a terminar la jornada agotado.
-* **Movimiento aeróbico moderado:** caminar a paso vivo o entrenar fuerza a intensidad controlada ayuda a metabolizar las hormonas del estrés y mejora la sensibilidad de los receptores celulares al cortisol.
+* Dedica cinco minutos al día a exhalar más lento de lo que inhalas (por ejemplo, inhalar en 4 segundos y exhalar en 6) para estimular el nervio vago y bajar el tono simpático.
+* Introduce pausas activas de cinco minutos entre bloques de trabajo (caminar o movilizar hombros y columna torácica) para cortar la señal de alerta antes de terminar la jornada agotado.
+* Mantén ejercicio aeróbico o de fuerza a intensidad moderada: caminar a paso vivo o entrenar fuerza bien dosificada ayuda a metabolizar las hormonas del estrés y mejora la sensibilidad celular al cortisol.
 
 Cuando el sistema nervioso sale del modo amenaza permanente, la musculatura deja de tensarse por defecto y el umbral del dolor vuelve a subir.
 

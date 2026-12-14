@@ -10,28 +10,28 @@ tags: ["resonancia", "hernia discal", "dolor lumbar", "mitos"]
 image: "/images/mri_spine_health.webp"
 ---
 
-Cuando recibimos el informe de una resonancia magnética que menciona palabras como "hernia discal", "deshidratación" o "protusión", es completamente natural asustarse. La tendencia inmediata es pensar que nuestra espalda está "rota", que somos frágiles y que debemos dejar de movernos para no empeorar las cosas. Sin embargo, la ciencia moderna nos dice lo contrario: tu resonancia muestra tu edad, no tu dolor.
+Cuando recibimos el informe de una resonancia magnética con palabras como "hernia discal", "deshidratación" o "protrusión", es normal asustarse. La primera reacción suele ser pensar que la espalda está rota y que conviene dejar de moverse para evitar empeorar. Los datos científicos cuentan otra historia: la resonancia refleja la edad de tus tejidos, mucho más que la causa directa de tu dolor.
 
 ![Evidencia clínica sobre resonancia y salud de la columna](/images/mri_spine_health.webp)
 
-## Lo que dicen los datos: Prevalencia en asintomáticos
+## Qué muestran los datos en personas sin dolor
 
-Un estudio referente publicado por **Brinjikji W. et al. (2015)** analizó a miles de personas que **no tenían ningún tipo de dolor de espalda**. Los resultados son reveladores:
+La revisión sistemática publicada por **Brinjikji W. et al. (2015)** en el *American Journal of Neuroradiology* analizó a 3.110 adultos que **no tenían ningún dolor de espalda**. Los hallazgos desmontan muchos temores habituales:
 
-*   **El 30% de la población sana y sin dolor** presenta hernias discales lumbares.
-*   Si dividimos por edades, la presencia de hernias es del **35% en personas de 40 años o más**, frente a un **25% en menores de 40 años**.
-*   Otros hallazgos como la deshidratación del disco (desgaste normal) aparecen en más del **50% de las personas sanas de 40 años** y en más del **80% de los de 50 años**.
+* Un **30 % de la población sana y sin dolor** presenta hernias discales lumbares.
+* Por franjas de edad, las hernias aparecen en el **35 % de las personas de 40 años o más**, frente a un **25 % en menores de 40**.
+* La deshidratación discal aparece en más del **50 % de los adultos sanos de 40 años** y supera el **80 % a partir de los 50**.
 
-¿Qué significa esto? Significa que tener una hernia discal o desgaste en la columna es el equivalente exacto a tener **arrugas en la piel o canas en el pelo**. Son signos normales del paso del tiempo que no determinan si vamos a sufrir dolor o no.
+Tener una hernia discal o signos de desgaste en la columna equivale a tener arrugas en la piel o canas en el pelo: son cambios normales con el paso de los años que por sí solos no predicen si vas a sufrir dolor.
 
 ## El peligro de la kinesiofobia
 
-El verdadero problema de centrarse excesivamente en una imagen radiológica es que genera **kinesiofobia** (miedo al movimiento). Creer que nuestra columna es frágil nos lleva a evitar movernos, a ponernos rígidos y a dejar las actividades que nos gustan. 
+Dar demasiado peso al informe radiológico suele alimentar la **kinesiofobia** (miedo al movimiento). Creer que la columna es frágil lleva a moverse menos, tensar la espalda al agacharse y abandonar actividades cotidianas.
 
-Irónicamente, evitar el movimiento debilita la musculatura protectora, reduce la circulación del disco (que necesita movimiento para nutrirse) e incrementa la sensibilidad de nuestro sistema nervioso. En resumen: **el miedo al daño suele ser mucho más discapacitante que el daño real en los tejidos**.
+Evitar el movimiento debilita la musculatura protectora, empeora la nutrición del disco intervertebral (que depende de la compresión y descompresión al moverse) y aumenta la sensibilidad del sistema nervioso. Con frecuencia, el miedo a dañarse incapacita más que la propia alteración vista en la prueba.
 
-## Conclusión: Tu columna es robusta y resiliente
+## Tu columna es fuerte y adaptable
 
-La resonancia magnética es una herramienta excelente para descartar problemas graves, pero **no es una foto de tu dolor**. Tu columna es una estructura extremadamente fuerte, robusta y diseñada para el movimiento. 
+La resonancia magnética sirve muy bien para descartar patologías graves, aunque por sí sola rara vez explica la intensidad del dolor. Tu columna es una estructura fuerte y preparada para soportar carga y movimiento.
 
-Si tienes una hernia y dolor de espalda, el camino hacia la recuperación no pasa por el reposo absoluto o el miedo a doblarte, sino por el **afrontamiento activo**: reintroducir el movimiento graduado y enseñarle a tu cerebro que tu cuerpo sigue siendo seguro y capaz.
+Si convives con dolor lumbar y tienes una hernia en la resonancia, la recuperación suele avanzar mediante el **afrontamiento activo**: reintroducir el movimiento de forma graduada para que el cuerpo gane capacidad y el sistema nervioso recupere confianza.

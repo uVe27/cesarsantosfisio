@@ -10,28 +10,28 @@ tags: ["MRI", "herniated disc", "low back pain", "myths"]
 image: "/images/mri_spine_health.webp"
 ---
 
-When we receive an MRI report mentioning words like "herniated disc", "dehydration", or "protrusion", it is completely natural to be scared. The immediate tendency is to think that our spine is "broken", that we are fragile, and that we must stop moving to avoid making things worse. However, modern science tells us otherwise: your MRI shows your age, not your pain.
+Reading an MRI report filled with words like "herniated disc", "dehydration", or "protrusion" easily triggers fear. The first impulse is to assume the spine is damaged and stop moving to protect it. Clinical evidence paints a different picture: an MRI mainly records age-related changes in your tissues rather than the direct cause of pain.
 
 ![Clinical evidence on MRI findings and spinal health](/images/mri_spine_health.webp)
 
-## What the data says: Prevalence in asymptomatic people
+## What imaging data show in pain-free adults
 
-A landmark systematic review published by **Brinjikji W. et al. (2015)** in the *American Journal of Neuroradiology* analyzed 3,110 adults who **had absolutely no back pain**. The results are eye-opening:
+The systematic review published by **Brinjikji W. et al. (2015)** in the *American Journal of Neuroradiology* examined 3,110 adults who had **no back pain at all**:
 
-*   **30% of the healthy, pain-free population** presents lumbar disc herniations.
-*   Segmented by age, the presence of herniations is **35% in individuals aged 40 or older**, compared to **25% in those under 40**.
-*   Other findings like disc dehydration (normal wear and tear) appear in more than **50% of healthy 40-year-olds** and over **80% of those aged 50**.
+* **30% of pain-free adults** had lumbar disc herniations on MRI.
+* By age group, disc herniations appeared in **35% of adults aged 40 or older**, compared with **25% of those under 40**.
+* Disc dehydration appeared in more than **50% of pain-free 40-year-olds** and over **80% of pain-free 50-year-olds**.
 
-What does this mean? It means that having a herniated disc or spinal wear is the exact equivalent of having **wrinkles on your skin or gray hair**. They are normal signs of the passage of time that do not determine whether we will suffer pain.
+Disc wear and herniations on a scan behave much like gray hair or skin wrinkles: normal changes that accumulate over time and do not reliably predict pain on their own.
 
-## The danger of kinesiofobia
+## The cost of kinesiophobia
 
-The real problem with focusing excessively on a radiological image is that it generates **kinesiofobia** (fear of movement). Believing our spine is fragile leads us to avoid movement, stiffen up, and drop the activities we love.
+Giving too much weight to a radiology report often feeds **kinesiophobia** (fear of movement). Believing the spine is fragile leads people to stiffen up, guard everyday tasks, and drop activities they enjoy.
 
-Ironically, avoiding movement weakens protective muscles, reduces circulation to the disc (which needs movement to receive nutrients), and increases the sensitivity of our nervous system. In short: **fear of damage is often far more disabling than actual tissue damage**.
+Avoiding movement weakens supporting muscles, reduces nutrient exchange inside intervertebral discs, and heightens nervous system sensitivity. Fear of injury often causes more disability than the finding seen on the scan.
 
-## Conclusion: Your spine is robust and resilient
+## Your spine is strong and adaptable
 
-An MRI is an excellent tool to rule out serious pathology, but **it is not a picture of your pain**. Your spine is an extremely strong, robust structure designed for movement.
+An MRI is useful for ruling out serious medical conditions, yet it rarely measures pain intensity. Your spine is a strong structure built to tolerate daily load and movement.
 
-If you have a herniation and back pain, the path to recovery does not lie in absolute rest or the fear of bending, but in **active coping**: reintroducing graded movement and teaching your brain that your body is still safe and capable.
+When back pain coexists with an MRI herniation, recovery usually progresses through **active coping**: reintroducing graded movement so tissues regain tolerance and the nervous system rebuilds confidence.

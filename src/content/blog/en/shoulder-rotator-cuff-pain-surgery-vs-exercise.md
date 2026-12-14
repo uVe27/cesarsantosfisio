@@ -33,10 +33,10 @@ When the rotator cuff has lost strength and endurance for overhead work, removin
 
 Evidence-based rehabilitation focuses on rebuilding capacity step by step:
 
-1. **Settle acute irritability:** temporarily dial back repetitive overhead tasks that trigger sharp flare-ups while keeping comfortable daily motion active.
-2. **Strengthen the rotator cuff:** perform controlled external rotation, internal rotation, and elevation exercises using resistance bands or light weights in tolerable ranges.
-3. **Support the scapula and thoracic spine:** comfortable overhead movement depends on thoracic extension and steady scapular control.
-4. **Respect tendon timelines:** tendons require 12 to 16 weeks of consistent progressive loading to adapt. Stopping after three weeks accounts for many apparent failures of conservative rehab.
+1. Temporarily dial back repetitive overhead tasks that trigger sharp flare-ups while keeping comfortable daily motion active.
+2. Strengthen the rotator cuff with controlled external rotation, internal rotation, and elevation exercises using resistance bands or light weights in tolerable ranges.
+3. Train thoracic extension and steady scapular control so the arm moves from a stable base.
+4. Respect tendon adaptation timelines: tendons need 12 to 16 weeks of consistent progressive loading to remodel, and stopping after three weeks accounts for many apparent failures of conservative rehab.
 
 Before choosing surgery for non-traumatic subacromial pain, completing a well-dosed strength program with professional guidance gives your shoulder its strongest chance to recover.
 

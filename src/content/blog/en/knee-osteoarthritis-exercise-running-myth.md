@@ -22,9 +22,9 @@ In 2017, **Alentorn-Geli et al.** published a systematic review and meta-analysi
 
 The findings reversed conventional wisdom:
 
-* **Recreational runners:** only **3.5%** had hip or knee osteoarthritis.
-* **Sedentary non-runners:** prevalence rose to **10.2%**, nearly three times higher than in recreational runners.
-* **Elite competitive runners (extreme high mileage):** prevalence reached **13.3%**.
+* Among recreational runners, only **3.5%** had hip or knee osteoarthritis.
+* Among sedentary non-runners, prevalence rose to **10.2%**, nearly three times higher than in recreational runners.
+* Among elite competitive runners logging extreme mileage, prevalence reached **13.3%**.
 
 Biologically, this U-shaped curve makes sense. Both chronic inactivity and extreme competitive overload stress the joint, whereas regular recreational loading protects cartilage health.
 
@@ -40,9 +40,9 @@ Articular cartilage has no direct blood supply. To exchange oxygen, water, and n
 
 Seeing osteoarthritic changes on an X-ray does not require stopping physical activity. International clinical guidelines place progressive strength training and graded aerobic movement at the center of symptom management.
 
-* **Build lower-limb strength:** stronger quadriceps, hamstrings, and hip stabilizers share load across every step and stair climb.
-* **Progress volume gradually:** flare-ups typically follow abrupt spikes in distance or intensity rather than steady weekly habits.
-* **Apply the 24-hour check:** mild, tolerable discomfort during movement (up to 3 out of 10) that settles back to baseline by the next morning signals a safe training dose.
+* Strengthen the quadriceps, hamstrings, and hip muscles so they share load across every step and stair climb.
+* Increase weekly distance gradually, because flare-ups usually follow abrupt jumps in volume.
+* Apply the 24-hour check: mild, tolerable discomfort during movement (up to 3 out of 10) that settles back to baseline by the next morning signals a safe training dose.
 
 Well-dosed movement keeps knees lubricated, resilient, and capable across every decade of life.
 

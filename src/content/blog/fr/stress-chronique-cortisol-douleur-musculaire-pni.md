@@ -22,9 +22,9 @@ Dans une revue de référence publiée dans *Physical Therapy*, **Hannibal et Bi
 
 Sur un épisode bref, le stress remplit un rôle protecteur : l'axe hypothalamo-hypophyso-surrénalien libère cortisol et adrénaline pour mobiliser l'énergie, freiner l'inflammation aiguë et atténuer temporairement la douleur. La difficulté apparaît lorsque cet état d'alerte persiste des mois durant.
 
-1. **Résistance au cortisol :** sous l'effet d'une exposition continue, les cellules immunitaires réduisent la sensibilité de leurs récepteurs aux glucocorticoïdes. Le cortisol perd alors son pouvoir anti-inflammatoire habituel.
-2. **Inflammation de bas grade :** sans ce frein naturel, les cytokines pro-inflammatoires augmentent, sensibilisant les terminaisons nerveuses et abaissant le seuil douloureux des muscles et articulations.
-3. **Tonus musculaire défensif :** l'activation sympathique prolongée entretient une contraction basale permanente autour du cou, des épaules et de la colonne, favorisant la raideur et la fatigue locale.
+1. Sous l'effet d'une exposition continue au stress, les cellules immunitaires réduisent la sensibilité de leurs récepteurs aux glucocorticoïdes (résistance au cortisol), ce qui prive l'organisme de son frein anti-inflammatoire habituel.
+2. Sans ce frein, les cytokines pro-inflammatoires entretiennent une inflammation de bas grade qui sensibilise les terminaisons nerveuses et abaisse le seuil douloureux des muscles et articulations.
+3. L'activation sympathique prolongée maintient en parallèle une contraction basale permanente autour du cou, des épaules et de la colonne, favorisant la raideur et la fatigue locale.
 
 ## Pourquoi la physiothérapie intégrative regarde au-delà du muscle
 
@@ -34,9 +34,9 @@ En combinant mouvement gradué et régulation du système nerveux autonome, les 
 
 ## Trois leviers quotidiens pour apaiser l'axe du stress
 
-* **Respiration lente à expiration prolongée :** consacrer cinq minutes à inspirer sur 4 secondes et expirer sur 6 secondes stimule le nerf vague et diminue le tonus sympathique.
-* **Pauses actives courtes entre les blocs de travail :** marcher cinq minutes ou mobiliser les épaules et le dos thoracique interrompt le signal d'alerte continu bien mieux qu'une journée sans pause.
-* **Exercice aérobie et renforcement modéré :** la marche rapide ou le renforcement dosé améliorent la sensibilité cellulaire au cortisol et rééquilibrent le système nerveux autonome.
+* Consacrez cinq minutes par jour à inspirer sur 4 secondes et expirer sur 6 secondes pour stimuler le nerf vague et diminuer le tonus sympathique.
+* Intercalez des pauses actives de cinq minutes (marche ou mobilité thoracique) entre vos blocs de travail au lieu d'enchaîner jusqu'à l'épuisement.
+* Pratiquez une activité aérobie ou un renforcement modéré : la marche rapide et les exercices dosés améliorent la sensibilité cellulaire au cortisol et rééquilibrent le système nerveux autonome.
 
 Lorsque le système nerveux quitte l'état de vigilance permanente, la musculature relâche sa garde et le seuil de tolérance à la douleur remonte.
 

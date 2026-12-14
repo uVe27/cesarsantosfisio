@@ -33,10 +33,10 @@ Lorsque les tendons de la coiffe ont perdu leur tolérance aux gestes du quotidi
 
 La rééducation fondée sur les preuves reconstruit la capacité de l'épaule étape par étape :
 
-1. **Apaiser l'irritabilité initiale :** réduire temporairement les gestes répétitifs au-dessus de la tête qui déclenchent des pics douloureux, tout en gardant le bras actif dans des amplitudes confortables.
-2. **Renforcer la coiffe des rotateurs :** intégrer des exercices contrôlés de rotation externe, rotation interne et élévation avec élastique ou charges légères dans des amplitudes tolérables.
-3. **Soutenir l'omoplate et le dos thoracique :** une élévation fluide du bras dépend d'une bonne mobilité thoracique et d'une stabilisation scapulaire efficace.
-4. **Respecter les délais biologiques :** le tissu tendineux demande 12 à 16 semaines de travail régulier pour se remodeler. Arrêter au bout de trois semaines explique la majorité des échecs apparents de la rééducation.
+1. Réduisez temporairement les gestes répétitifs au-dessus de la tête qui déclenchent des pics douloureux, tout en gardant le bras actif dans des amplitudes confortables.
+2. Renforcez la coiffe des rotateurs avec des exercices contrôlés de rotation externe, rotation interne et élévation à l'élastique ou avec charges légères dans des amplitudes tolérables.
+3. Travaillez l'extension thoracique et le contrôle de l'omoplate afin que l'élévation du bras s'appuie sur une base stable.
+4. Respectez les délais biologiques du tendon : il faut 12 à 16 semaines de travail régulier pour obtenir un remodelage, et s'arrêter au bout de trois semaines explique la majorité des échecs apparents de la rééducation.
 
 Avant d'envisager une opération pour une douleur sous-acromiale non traumatique, mener à terme un programme structuré de renforcement progressif offre à l'épaule ses meilleures chances de récupération.
 

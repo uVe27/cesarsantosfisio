@@ -22,9 +22,9 @@ En 2017, **Alentorn-Geli et al.** publicaron en el *Journal of Orthopaedic & Spo
 
 Los números sorprendieron a mucha gente:
 
-* **Corredores recreativos:** solo un **3,5 %** presentaba artrosis de rodilla o cadera.
-* **Personas sedentarias (no corredoras):** la prevalencia subía al **10,2 %**, casi el triple que en los corredores aficionados.
-* **Corredores competitivos de élite (alto volumen extremo):** el porcentaje alcanzaba el **13,3 %**.
+* Entre los corredores recreativos, solo un **3,5 %** presentaba artrosis de rodilla o cadera.
+* Entre las personas sedentarias, la prevalencia subía al **10,2 %**, casi el triple que en los corredores aficionados.
+* Entre los corredores competitivos de élite (con volúmenes extremos), el porcentaje alcanzaba el **13,3 %**.
 
 La conclusión clínica tiene un sentido biológico claro: tanto la falta total de estímulo mecánico como el sobreuso extremo sin recuperación perjudican la articulación. En cambio, la actividad moderada y regular actúa como un factor protector.
 
@@ -40,9 +40,9 @@ El cartílago que recubre tus rodillas y caderas carece de vasos sanguíneos pro
 
 Tener signos de artrosis en una radiografía no te condena al sofá. De hecho, las guías clínicas internacionales coinciden en que el ejercicio terapéutico de fuerza y la actividad aeróbica dosificada son el tratamiento de primera línea para reducir el dolor y mejorar la función.
 
-* **Prioriza la fuerza de pierna:** fortalecer cuádriceps, isquiotibiales y glúteos reduce el estrés mecánico directo sobre la articulación en cada paso.
-* **Controla las rampas de carga:** el problema rara vez es la actividad en sí, sino pasar de caminar veinte minutos a correr una hora sin adaptación previa.
-* **Usa la regla de las 24 horas:** una molestia leve durante el ejercicio (hasta 3 sobre 10) que desaparece al día siguiente suele indicar que la dosis de carga ha sido segura y bien tolerada.
+* Fortalece cuádriceps, isquiotibiales y glúteos para reducir el estrés mecánico directo sobre la articulación en cada paso.
+* Sube el volumen de forma progresiva: los brotes suelen aparecer cuando pasas de caminar veinte minutos a correr una hora sin adaptación previa.
+* Aplica la regla de las 24 horas: una molestia leve durante el ejercicio (hasta 3 sobre 10) que desaparece al día siguiente suele indicar que la dosis de carga ha sido segura y bien tolerada.
 
 Tu rodilla necesita movimiento bien medido para mantenerse lubricada, resistente y funcional con los años.
 

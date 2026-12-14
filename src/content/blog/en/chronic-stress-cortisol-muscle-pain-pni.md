@@ -22,9 +22,9 @@ In a landmark review in *Physical Therapy*, **Hannibal and Bishop (2014)** detai
 
 In short bursts, stress serves a clear biological purpose: the hypothalamic-pituitary-adrenal (HPA) axis releases cortisol and adrenaline to mobilize energy, suppress acute inflammation, and temporarily dampen pain. The difficulty starts when that alarm remains active for months.
 
-1. **Cortisol receptor resistance:** under sustained stress, immune cells downregulate glucocorticoid receptor sensitivity. Cortisol loses its normal anti-inflammatory braking effect.
-2. **Low-grade systemic inflammation:** without effective braking, pro-inflammatory cytokines rise, sensitizing peripheral nerve endings and lowering pain thresholds across muscles and joints.
-3. **Protective muscle guarding:** sustained sympathetic activation maintains low-level baseline contraction around the neck, shoulder girdle, and paraspinal muscles, producing persistent stiffness and fatigue.
+1. Under sustained stress, immune cells downregulate glucocorticoid receptor sensitivity (cortisol resistance), so cortisol loses its normal anti-inflammatory braking effect.
+2. Without effective braking, pro-inflammatory cytokines rise, sustaining low-grade inflammation that sensitizes nerve endings and lowers pain thresholds across muscles and joints.
+3. Prolonged sympathetic activation also maintains baseline muscular guarding around the neck, shoulder girdle, and paraspinal muscles, producing persistent stiffness and local fatigue.
 
 ## Why integrative physiotherapy looks beyond local tissue
 
@@ -34,9 +34,9 @@ When progressive movement is paired with practical nervous-system downregulation
 
 ## Three daily levers to steady the stress axis
 
-* **Slow breathing with extended exhalation:** five minutes of inhaling for 4 seconds and exhaling for 6 seconds activates vagal braking and eases sympathetic drive.
-* **Short movement breaks during cognitive load:** five minutes of walking or thoracic mobility interrupts continuous threat signaling far better than pushing through until exhaustion.
-* **Moderate aerobic and resistance exercise:** brisk walking or measured strength work improves cellular cortisol sensitivity and restores autonomic balance.
+* Spend five minutes a day inhaling for 4 seconds and exhaling for 6 seconds to engage vagal braking and ease sympathetic drive.
+* Take five-minute walking or thoracic mobility breaks during demanding desk work instead of pushing straight through to exhaustion.
+* Keep moderate aerobic or resistance exercise in your week: brisk walking or measured strength work improves cellular cortisol sensitivity and restores autonomic balance.
 
 Once the nervous system steps out of constant vigilance, guarded muscles can release and pain thresholds steadily rise.
 

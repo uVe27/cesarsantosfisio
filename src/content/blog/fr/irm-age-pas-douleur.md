@@ -10,28 +10,28 @@ tags: ["IRM", "hernie discale", "lombalgie", "mythes"]
 image: "/images/mri_spine_health.webp"
 ---
 
-Lorsque nous recevons un rapport d'IRM mentionnant des mots tels que « hernie discale », « déshydratation » ou « saillie », il est tout à fait naturel d'avoir peur. La tendance immédiate est de penser que notre colonne est « cassée », que nous sommes fragiles et que nous devons cesser de bouger pour ne pas aggraver les choses. Cependant, la science moderne nous dit le contraire : votre IRM montre votre âge, pas votre douleur.
+Lire un compte rendu d'IRM rempli de termes comme « hernie discale », « déshydratation » ou « protrusion » inquiète presque toujours. Le premier réflexe consiste à croire que le dos est abîmé et qu'il faut s'arrêter de bouger. Les données cliniques montrent pourtant une réalité différente : l'IRM reflète surtout l'âge de vos tissus bien plus que la cause directe de votre douleur.
 
 ![Preuves cliniques sur les résultats de l'IRM et la santé vertébrale](/images/mri_spine_health.webp)
 
-## Ce que disent les données : Prévalence chez les asymptomatiques
+## Ce que montrent les données chez les personnes sans douleur
 
-Une revue systématique de référence publiée par **Brinjikji W. et al. (2015)** dans l'*American Journal of Neuroradiology* a analysé 3 110 adultes qui **ne souffraient d'aucun mal de dos**. Les résultats sont révélateurs :
+La revue systématique publiée par **Brinjikji W. et al. (2015)** dans l'*American Journal of Neuroradiology* a étudié 3 110 adultes qui **ne souffraient d'aucun mal de dos** :
 
-*   **30 % de la population saine et sans douleur** présente des hernies discales lombaires.
-*   Si nous divisons par âge, la présence de hernies est de **35 % chez les personnes de 40 ans ou plus**, contre **25 % chez les moins de 40 ans**.
-*   D'autres résultats comme la déshydratation discale (usure normale) apparaissent chez plus de **50 % des personnes de 40 ans en bonne santé** et chez plus de **80 % de celles de 50 ans**.
+* **30 % de la population saine et sans douleur** présente des hernies discales lombaires.
+* Selon l'âge, la prévalence atteint **35 % chez les adultes de 40 ans ou plus**, contre **25 % chez les moins de 40 ans**.
+* La déshydratation discale apparaît chez plus de **50 % des personnes sans douleur de 40 ans** et chez plus de **80 % à partir de 50 ans**.
 
-Qu'est-ce que cela signifie ? Cela signifie qu'avoir une hernie discale ou de l'usure de la colonne est l'équivalent exact d'avoir **des rides sur la peau ou des cheveux blancs**. Ce sont des signes normaux du passage du temps qui ne déterminent pas si nous allons souffrir.
+Une hernie ou une usure discale à l'image ressemble beaucoup aux rides ou aux cheveux blancs : ce sont des évolutions normales avec le temps qui ne permettent pas, à elles seules, de prédire une douleur.
 
-## Le danger de la kinésiophobie
+## Le poids de la kinésiophobie
 
-Le véritable problème d'une focalisation excessive sur une image radiologique est qu'elle génère de la **kinésiophobie** (la peur du mouvement). Croire que notre colonne est fragile nous conduit à éviter de bouger, à devenir rigides et à abandonner les activités que nous aimons.
+Accorder trop d'importance au rapport d'imagerie nourrit souvent la **kinésiophobie** (la peur du mouvement). Croire que sa colonne est fragile pousse à se raidir, à éviter certains gestes et à délaisser ses activités habituelles.
 
-Ironiquement, éviter le mouvement affaiblit les muscles protecteurs, réduit la circulation dans le disque (qui a besoin de mouvement pour se nourrir) et augmente la sensibilité de notre système nerveux. En résumé : **la peur des dommages est souvent bien plus invalidante que les dommages réels des tissus**.
+Or, éviter de bouger affaiblit les muscles de soutien, ralentit les échanges nutritifs du disque intervertébral et augmente la sensibilité du système nerveux. La peur de s'abîmer limite souvent davantage que l'image observée sur l'examen.
 
-## Conclusion : Votre colonne est robuste et résiliente
+## Une colonne solide et adaptable
 
-L'IRM est un excellent outil pour écarter des pathologies graves, mais **ce n'est pas une photo de votre douleur**. Votre colonne est une structure extrêmement solide, robuste et conçue pour le mouvement.
+L'IRM reste un outil précieux pour écarter une pathologie grave, même si elle mesure mal l'intensité de la douleur. La colonne vertébrale est une structure solide conçue pour porter des charges et bouger.
 
-Si vous avez une hernie et mal au dos, la voie de la guérison ne passe pas par le repos absolu ou la peur de se pencher, mais par **l'adaptation active** : réintroduire le mouvement progressif et apprendre à votre cerveau que votre corps est toujours sûr et capable.
+Lorsqu'une lombalgie s'accompagne d'une hernie sur l'IRM, la récupération passe généralement par **l'adaptation active** : réintroduire le mouvement de façon progressive afin que les tissus regagnent en tolérance et que le système nerveux retrouve confiance.
