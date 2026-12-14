@@ -38,36 +38,44 @@ const categories = Array.from(new Set(enArticles.map(a => a.data.category)));
     <div role="feed" aria-label="Health and science articles">
       {enArticles.map((article) => {
         const cleanSlug = article.id.replace(/^en\//, '');
+        const articleUrl = `/en/demystifying-pain/${cleanSlug}`;
         return (
           <article 
-            style="border-bottom: 1px solid var(--border-color); padding-bottom: 30px; margin-bottom: 30px;" 
+            class="blog-list-item"
             aria-labelledby={`title-${cleanSlug}`}
             data-title={article.data.title}
             data-description={article.data.description}
             data-category={article.data.category}
             data-tags={JSON.stringify(article.data.tags || [])}
           >
-            <div style="display: flex; align-items: center; gap: 15px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; margin-bottom: 10px;">
-              <span style="color: var(--color-secondary);">{article.data.category}</span>
-              {article.data.doi && <span class="doi-badge">Ref: {article.data.doi}</span>}
-            </div>
-            
-            <h2 id={`title-${cleanSlug}`} style="font-size: 1.6rem; font-weight: 700; margin-bottom: 10px; text-transform: none; letter-spacing: normal;">
-              <a href={`/en/demystifying-pain/${cleanSlug}`} style="color: var(--text-color); text-decoration: none;">
-                {article.data.title}
+            {article.data.image && (
+              <a href={articleUrl} class="blog-list-thumb" tabindex="-1" aria-hidden="true">
+                <img src={article.data.image} alt={article.data.title} width="320" height="200" loading="lazy" />
               </a>
-            </h2>
-            
-            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 15px; line-height: 1.6;">
-              {article.data.description}
-            </p>
+            )}
+            <div>
+              <div style="display: flex; align-items: center; gap: 12px; font-size: 0.76rem; font-weight: 600; margin-bottom: 8px;">
+                <span style="color: var(--color-secondary);">{article.data.category}</span>
+                {article.data.doi && <span class="doi-badge">Ref: {article.data.doi}</span>}
+              </div>
+              
+              <h2 id={`title-${cleanSlug}`} style="font-size: 1.5rem; font-weight: 600; margin-bottom: 10px;">
+                <a href={articleUrl} style="color: var(--text-color); text-decoration: none;">
+                  {article.data.title}
+                </a>
+              </h2>
+              
+              <p style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 14px; line-height: 1.6;">
+                {article.data.description}
+              </p>
 
-            <div style="display: flex; gap: 15px; font-size: 0.8rem; color: var(--text-muted);">
-              <time datetime={article.data.pubDate.toISOString()}>
-                {new Date(article.data.pubDate).toLocaleDateString('en-US', { dateStyle: 'long' })}
-              </time>
-              <span>·</span>
-              <span>{t('authorLabel')}: {article.data.author}</span>
+              <div style="display: flex; gap: 12px; font-size: 0.8rem; color: var(--text-muted);">
+                <time datetime={article.data.pubDate.toISOString()}>
+                  {new Date(article.data.pubDate).toLocaleDateString('en-US', { dateStyle: 'long' })}
+                </time>
+                <span>·</span>
+                <span>{t('authorLabel')}: {article.data.author}</span>
+              </div>
             </div>
           </article>
         );

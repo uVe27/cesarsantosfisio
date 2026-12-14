@@ -113,44 +113,56 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
         </div>
       </div>
 
-      <!-- Clinical Starting Point Panel -->
+      <!-- Clinical Starting Point Panel with Editorial Photo -->
       <aside class="triage-panel" aria-labelledby="triage-heading">
-        <h2 id="triage-heading" class="triage-panel-title">Par où commencer aujourd'hui ?</h2>
-        <p class="triage-panel-sub">Choisissez la situation qui correspond le mieux à votre cas :</p>
+        <div class="triage-visual-wrap">
+          <img
+            src={`${import.meta.env.BASE_URL}images/hero_movement_editorial.webp`}
+            alt="Exercice contrôlé de mobilité thoracique dans un studio lumineux de physiothérapie"
+            class="triage-visual-img"
+            width="640"
+            height="360"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="triage-panel-body">
+          <h2 id="triage-heading" class="triage-panel-title">Par où commencer aujourd'hui ?</h2>
+          <p class="triage-panel-sub">Choisissez la situation qui correspond le mieux à votre cas :</p>
 
-        <ul class="triage-list">
-          <li class="triage-item">
-            <a href="/fr/demystifier-la-douleur/irm-age-pas-douleur" class="triage-link">
-              <span>
-                <span class="triage-link-title">J'ai une hernie ou une usure sur mon IRM</span>
-                <span class="triage-link-desc">Ce que montrent ces images et pourquoi reprendre le mouvement reste sûr.</span>
-              </span>
-              <span class="triage-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-          <li class="triage-item">
-            <a href="/fr/demystifier-la-douleur/frein-cerveau-controle-prefrontal" class="triage-link">
-              <span>
-                <span class="triage-link-title">Ma douleur dure depuis plus de 3 mois</span>
-                <span class="triage-link-desc">Comprendre l'alarme nerveuse et le frein inhibiteur préfrontal.</span>
-              </span>
-              <span class="triage-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-          <li class="triage-item">
-            <a href="/fr/guide-adaptation" class="triage-link">
-              <span>
-                <span class="triage-link-title">Je veux reprendre l'exercice sans rechute</span>
-                <span class="triage-link-desc">Calculez votre quota quotidien progressif grâce au pacing actif.</span>
-              </span>
-              <span class="triage-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-        </ul>
+          <ul class="triage-list">
+            <li class="triage-item">
+              <a href="/fr/demystifier-la-douleur/irm-age-pas-douleur" class="triage-link">
+                <span>
+                  <span class="triage-link-title">J'ai une hernie ou une usure sur mon IRM</span>
+                  <span class="triage-link-desc">Ce que montrent ces images et pourquoi reprendre le mouvement reste sûr.</span>
+                </span>
+                <span class="triage-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+            <li class="triage-item">
+              <a href="/fr/demystifier-la-douleur/frein-cerveau-controle-prefrontal" class="triage-link">
+                <span>
+                  <span class="triage-link-title">Ma douleur dure depuis plus de 3 mois</span>
+                  <span class="triage-link-desc">Comprendre l'alarme nerveuse et le frein inhibiteur préfrontal.</span>
+                </span>
+                <span class="triage-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+            <li class="triage-item">
+              <a href="/fr/guide-adaptation" class="triage-link">
+                <span>
+                  <span class="triage-link-title">Je veux reprendre l'exercice sans rechute</span>
+                  <span class="triage-link-desc">Calculez votre quota quotidien progressif grâce au pacing actif.</span>
+                </span>
+                <span class="triage-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+          </ul>
 
-        <p class="triage-evidence-note">
-          <strong>Donnée clinique :</strong> <span class="triage-stat-num">35 %</span> des adultes de plus de 40 ans présentent des hernies discales à l'IRM sans aucune douleur (Varun S. et al., 2025).
-        </p>
+          <p class="triage-evidence-note">
+            <strong>Donnée clinique :</strong> <span class="triage-stat-num">35 %</span> des adultes de plus de 40 ans présentent des hernies discales à l'IRM sans aucune douleur (Varun S. et al., 2025).
+          </p>
+        </div>
       </aside>
     </div>
 
@@ -175,15 +187,30 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Common Conditions / Editorial 2-Column Index -->
+  <!-- Common Conditions / Split Visual Header + Editorial 2-Column Index -->
   <section class="home-section" aria-labelledby="conditions-heading">
-    <div class="section-intro">
-      <h2 id="conditions-heading" class="section-title">
-        Quelle gêne ou douleur vous limite aujourd'hui ?
-      </h2>
-      <p class="section-lead">
-        Ressentir une douleur correspond rarement à une lésion irréversible. Repérez votre situation et consultez les données cliniques actuelles.
-      </p>
+    <div class="conditions-header-split">
+      <div>
+        <h2 id="conditions-heading" class="section-title">
+          Quelle gêne ou douleur vous limite aujourd'hui ?
+        </h2>
+        <p class="section-lead" style="margin-bottom: 18px;">
+          Ressentir une douleur correspond rarement à une lésion irréversible. Repérez votre situation et consultez les données cliniques actuelles pour reprendre votre rythme.
+        </p>
+        <a href="/fr/guide-adaptation" class="editorial-link">
+          Démarrer avec le calculateur d'activité graduée &rarr;
+        </a>
+      </div>
+      <div class="editorial-photo-frame">
+        <img
+          src={`${import.meta.env.BASE_URL}images/graded_activity.webp`}
+          alt="Marche active en plein air dans le cadre d'une reprise progressive de l'exercice"
+          class="editorial-photo-img"
+          width="640"
+          height="400"
+          loading="lazy"
+        />
+      </div>
     </div>
 
     <div class="conditions-grid">
@@ -281,6 +308,16 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <a href="/fr/a-propos" class="editorial-link">
             Parcours et méthode clinique &rarr;
           </a>
+          <div class="pillars-visual-wrap">
+            <img
+              src={`${import.meta.env.BASE_URL}images/manual_therapy_editorial.webp`}
+              alt="Thérapie manuelle clinique précise appliquée sur le haut du dos"
+              class="pillars-visual-img"
+              width="600"
+              height="375"
+              loading="lazy"
+            />
+          </div>
         </div>
 
         <div class="pillars-grid">
@@ -395,24 +432,39 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     <div class="articles-grid">
       {frArticles.map((article) => {
         const cleanSlug = article.id.replace(/^fr\//, '');
+        const articleUrl = `/fr/demystifier-la-douleur/${cleanSlug}`;
         return (
           <article class="article-card">
-            <span class="article-category">
-              {article.data.category}
-            </span>
-            <h3 class="article-title">
-              <a href={`/fr/demystifier-la-douleur/${cleanSlug}`}>
-                {article.data.title}
+            {article.data.image && (
+              <a href={articleUrl} class="article-card-media" tabindex="-1" aria-hidden="true">
+                <img
+                  src={article.data.image}
+                  alt={article.data.title}
+                  class="article-card-img"
+                  width="480"
+                  height="300"
+                  loading="lazy"
+                />
               </a>
-            </h3>
-            <p class="article-description">
-              {article.data.description}
-            </p>
-            <div class="article-footer">
-              <time datetime={article.data.pubDate.toISOString()}>
-                {new Date(article.data.pubDate).toLocaleDateString('fr-FR', { dateStyle: 'medium' })}
-              </time>
-              {article.data.doi && <span class="doi-badge">DOI: {article.data.doi.split('/')[1] || article.data.doi}</span>}
+            )}
+            <div class="article-card-body">
+              <span class="article-category">
+                {article.data.category}
+              </span>
+              <h3 class="article-title">
+                <a href={articleUrl}>
+                  {article.data.title}
+                </a>
+              </h3>
+              <p class="article-description">
+                {article.data.description}
+              </p>
+              <div class="article-footer">
+                <time datetime={article.data.pubDate.toISOString()}>
+                  {new Date(article.data.pubDate).toLocaleDateString('fr-FR', { dateStyle: 'medium' })}
+                </time>
+                {article.data.doi && <span class="doi-badge">DOI: {article.data.doi.split('/')[1] || article.data.doi}</span>}
+              </div>
             </div>
           </article>
         );
@@ -476,23 +528,35 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Closing Editorial CTA -->
+  <!-- Closing Editorial Visual CTA -->
   <section class="closing-cta" aria-labelledby="closing-cta-heading">
-    <div class="closing-cta-copy">
-      <h2 id="closing-cta-heading" class="section-title" style="font-size: 1.65rem; margin-bottom: 8px;">
-        Besoin d'une orientation clinique sur votre situation ?
-      </h2>
-      <p class="section-lead" style="font-size: 0.96rem;">
-        Écrivez-moi vos questions ou calculez dès maintenant votre quota de reprise dans le guide gratuit d'adaptation active.
-      </p>
+    <div class="closing-cta-content">
+      <div class="closing-cta-copy">
+        <h2 id="closing-cta-heading" class="section-title" style="font-size: 1.75rem; margin-bottom: 10px;">
+          Besoin d'une orientation clinique sur votre situation ?
+        </h2>
+        <p class="section-lead" style="font-size: 0.96rem;">
+          Écrivez-moi vos questions ou calculez dès maintenant votre quota de reprise dans le guide gratuit d'adaptation active.
+        </p>
+      </div>
+      <div class="closing-cta-actions">
+        <a href="/fr/contact" class="btn-submit" style="width: auto;">
+          Contacter Cesar Santos
+        </a>
+        <a href="/fr/guide-adaptation" class="btn-link">
+          Ouvrir le guide d'adaptation &rarr;
+        </a>
+      </div>
     </div>
-    <div class="closing-cta-actions">
-      <a href="/fr/contact" class="btn-submit" style="width: auto;">
-        Contacter Cesar Santos
-      </a>
-      <a href="/fr/guide-adaptation" class="btn-link">
-        Ouvrir le guide d'adaptation &rarr;
-      </a>
+    <div class="closing-cta-media">
+      <img
+        src={`${import.meta.env.BASE_URL}images/pacing_activity.webp`}
+        alt="Pause récupératrice et gestion équilibrée du rythme dans un intérieur lumineux"
+        class="closing-cta-img"
+        width="560"
+        height="360"
+        loading="lazy"
+      />
     </div>
   </section>
 

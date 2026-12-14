@@ -113,44 +113,56 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
         </div>
       </div>
 
-      <!-- Clinical Starting Point Panel -->
+      <!-- Clinical Starting Point Panel with Editorial Photo -->
       <aside class="triage-panel" aria-labelledby="triage-heading">
-        <h2 id="triage-heading" class="triage-panel-title">Where to start today?</h2>
-        <p class="triage-panel-sub">Select the situation closest to what you are experiencing:</p>
+        <div class="triage-visual-wrap">
+          <img
+            src={`${import.meta.env.BASE_URL}images/hero_movement_editorial.webp`}
+            alt="Controlled thoracic spine mobility exercise in a bright contemporary physiotherapy studio"
+            class="triage-visual-img"
+            width="640"
+            height="360"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="triage-panel-body">
+          <h2 id="triage-heading" class="triage-panel-title">Where to start today?</h2>
+          <p class="triage-panel-sub">Select the situation closest to what you are experiencing:</p>
 
-        <ul class="triage-list">
-          <li class="triage-item">
-            <a href="/en/demystifying-pain/mri-age-not-pain" class="triage-link">
-              <span>
-                <span class="triage-link-title">I have a herniated disc or wear on my MRI</span>
-                <span class="triage-link-desc">What imaging findings mean and why safe movement remains possible.</span>
-              </span>
-              <span class="triage-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-          <li class="triage-item">
-            <a href="/en/demystifying-pain/brain-brake-prefrontal-control" class="triage-link">
-              <span>
-                <span class="triage-link-title">My pain has lasted more than 3 months</span>
-                <span class="triage-link-desc">How nervous system sensitization and prefrontal pain inhibition work.</span>
-              </span>
-              <span class="triage-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-          <li class="triage-item">
-            <a href="/en/coping-guide" class="triage-link">
-              <span>
-                <span class="triage-link-title">I want to resume exercise without flare-ups</span>
-                <span class="triage-link-desc">Calculate your safe daily movement quota using graded pacing.</span>
-              </span>
-              <span class="triage-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-        </ul>
+          <ul class="triage-list">
+            <li class="triage-item">
+              <a href="/en/demystifying-pain/mri-age-not-pain" class="triage-link">
+                <span>
+                  <span class="triage-link-title">I have a herniated disc or wear on my MRI</span>
+                  <span class="triage-link-desc">What imaging findings mean and why safe movement remains possible.</span>
+                </span>
+                <span class="triage-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+            <li class="triage-item">
+              <a href="/en/demystifying-pain/brain-brake-prefrontal-control" class="triage-link">
+                <span>
+                  <span class="triage-link-title">My pain has lasted more than 3 months</span>
+                  <span class="triage-link-desc">How nervous system sensitization and prefrontal pain inhibition work.</span>
+                </span>
+                <span class="triage-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+            <li class="triage-item">
+              <a href="/en/coping-guide" class="triage-link">
+                <span>
+                  <span class="triage-link-title">I want to resume exercise without flare-ups</span>
+                  <span class="triage-link-desc">Calculate your safe daily movement quota using graded pacing.</span>
+                </span>
+                <span class="triage-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </li>
+          </ul>
 
-        <p class="triage-evidence-note">
-          <strong>Clinical data:</strong> <span class="triage-stat-num">35%</span> of pain-free adults over 40 show herniated discs on lumbar MRI (Varun S. et al., 2025).
-        </p>
+          <p class="triage-evidence-note">
+            <strong>Clinical data:</strong> <span class="triage-stat-num">35%</span> of pain-free adults over 40 show herniated discs on lumbar MRI (Varun S. et al., 2025).
+          </p>
+        </div>
       </aside>
     </div>
 
@@ -175,15 +187,30 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Common Conditions / Editorial 2-Column Index -->
+  <!-- Common Conditions / Split Visual Header + Editorial 2-Column Index -->
   <section class="home-section" aria-labelledby="conditions-heading">
-    <div class="section-intro">
-      <h2 id="conditions-heading" class="section-title">
-        What pain or limitation is holding you back?
-      </h2>
-      <p class="section-lead">
-        Physical pain rarely equals irreversible structural damage. Find your situation below and review what current clinical evidence shows.
-      </p>
+    <div class="conditions-header-split">
+      <div>
+        <h2 id="conditions-heading" class="section-title">
+          What pain or limitation is holding you back?
+        </h2>
+        <p class="section-lead" style="margin-bottom: 18px;">
+          Physical pain rarely equals irreversible structural damage. Find your situation below and review what current clinical evidence shows to regain daily movement.
+        </p>
+        <a href="/en/coping-guide" class="editorial-link">
+          Start with the graded activity calculator &rarr;
+        </a>
+      </div>
+      <div class="editorial-photo-frame">
+        <img
+          src={`${import.meta.env.BASE_URL}images/graded_activity.webp`}
+          alt="Adult walking outdoors in sunlight building graded physical activity"
+          class="editorial-photo-img"
+          width="640"
+          height="400"
+          loading="lazy"
+        />
+      </div>
     </div>
 
     <div class="conditions-grid">
@@ -281,6 +308,16 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <a href="/en/about-me" class="editorial-link">
             Clinical approach and credentials &rarr;
           </a>
+          <div class="pillars-visual-wrap">
+            <img
+              src={`${import.meta.env.BASE_URL}images/manual_therapy_editorial.webp`}
+              alt="Targeted hands-on clinical physiotherapy mobilization of the upper back"
+              class="pillars-visual-img"
+              width="600"
+              height="375"
+              loading="lazy"
+            />
+          </div>
         </div>
 
         <div class="pillars-grid">
@@ -395,24 +432,39 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     <div class="articles-grid">
       {enArticles.map((article) => {
         const cleanSlug = article.id.replace(/^en\//, '');
+        const articleUrl = `/en/demystifying-pain/${cleanSlug}`;
         return (
           <article class="article-card">
-            <span class="article-category">
-              {article.data.category}
-            </span>
-            <h3 class="article-title">
-              <a href={`/en/demystifying-pain/${cleanSlug}`}>
-                {article.data.title}
+            {article.data.image && (
+              <a href={articleUrl} class="article-card-media" tabindex="-1" aria-hidden="true">
+                <img
+                  src={article.data.image}
+                  alt={article.data.title}
+                  class="article-card-img"
+                  width="480"
+                  height="300"
+                  loading="lazy"
+                />
               </a>
-            </h3>
-            <p class="article-description">
-              {article.data.description}
-            </p>
-            <div class="article-footer">
-              <time datetime={article.data.pubDate.toISOString()}>
-                {new Date(article.data.pubDate).toLocaleDateString('en-US', { dateStyle: 'medium' })}
-              </time>
-              {article.data.doi && <span class="doi-badge">DOI: {article.data.doi.split('/')[1] || article.data.doi}</span>}
+            )}
+            <div class="article-card-body">
+              <span class="article-category">
+                {article.data.category}
+              </span>
+              <h3 class="article-title">
+                <a href={articleUrl}>
+                  {article.data.title}
+                </a>
+              </h3>
+              <p class="article-description">
+                {article.data.description}
+              </p>
+              <div class="article-footer">
+                <time datetime={article.data.pubDate.toISOString()}>
+                  {new Date(article.data.pubDate).toLocaleDateString('en-US', { dateStyle: 'medium' })}
+                </time>
+                {article.data.doi && <span class="doi-badge">DOI: {article.data.doi.split('/')[1] || article.data.doi}</span>}
+              </div>
             </div>
           </article>
         );
@@ -476,23 +528,35 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Closing Editorial CTA -->
+  <!-- Closing Editorial Visual CTA -->
   <section class="closing-cta" aria-labelledby="closing-cta-heading">
-    <div class="closing-cta-copy">
-      <h2 id="closing-cta-heading" class="section-title" style="font-size: 1.65rem; margin-bottom: 8px;">
-        Looking for clinical guidance on your pain?
-      </h2>
-      <p class="section-lead" style="font-size: 0.96rem;">
-        Send a message with your questions or build your starting movement quota right now in the free coping guide.
-      </p>
+    <div class="closing-cta-content">
+      <div class="closing-cta-copy">
+        <h2 id="closing-cta-heading" class="section-title" style="font-size: 1.75rem; margin-bottom: 10px;">
+          Looking for clinical guidance on your pain?
+        </h2>
+        <p class="section-lead" style="font-size: 0.96rem;">
+          Send a message with your questions or build your starting movement quota right now in the free coping guide.
+        </p>
+      </div>
+      <div class="closing-cta-actions">
+        <a href="/en/contact" class="btn-submit" style="width: auto;">
+          Contact Cesar Santos
+        </a>
+        <a href="/en/coping-guide" class="btn-link">
+          Open active coping guide &rarr;
+        </a>
+      </div>
     </div>
-    <div class="closing-cta-actions">
-      <a href="/en/contact" class="btn-submit" style="width: auto;">
-        Contact Cesar Santos
-      </a>
-      <a href="/en/coping-guide" class="btn-link">
-        Open active coping guide &rarr;
-      </a>
+    <div class="closing-cta-media">
+      <img
+        src={`${import.meta.env.BASE_URL}images/pacing_activity.webp`}
+        alt="Balanced recovery rest and daily pacing in a sunlit living space"
+        class="closing-cta-img"
+        width="560"
+        height="360"
+        loading="lazy"
+      />
     </div>
   </section>
 
