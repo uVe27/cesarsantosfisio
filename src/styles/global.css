@@ -1379,6 +1379,108 @@ a:hover {
   align-items: center;
 }
 
+/* Editorial Newsletter Form inside Closing Band */
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 540px;
+}
+
+.newsletter-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.newsletter-row .form-control {
+  flex: 1 1 auto;
+  background-color: var(--bg-color);
+  min-height: 44px;
+}
+
+.newsletter-row .btn-submit {
+  width: auto;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+  .newsletter-row {
+    flex-direction: column;
+  }
+
+  .newsletter-row .btn-submit {
+    width: 100%;
+  }
+}
+
+.newsletter-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.newsletter-consent input[type="checkbox"] {
+  margin-top: 3px;
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  accent-color: var(--color-secondary);
+}
+
+.newsletter-consent a {
+  color: var(--color-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .newsletter-consent a {
+  color: var(--color-secondary-light);
+}
+
+.newsletter-success {
+  display: none;
+  padding: 12px 14px;
+  border-radius: var(--radius-control);
+  background-color: rgba(44, 91, 95, 0.09);
+  border: 1px solid rgba(44, 91, 95, 0.28);
+  color: var(--text-color);
+  font-size: 0.88rem;
+  line-height: 1.48;
+}
+
+.dark .newsletter-success {
+  background-color: rgba(104, 176, 183, 0.14);
+  border-color: rgba(104, 176, 183, 0.34);
+}
+
+.newsletter-secondary {
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+}
+
+.newsletter-secondary a {
+  color: var(--color-secondary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .newsletter-secondary a {
+  color: var(--color-secondary-light);
+}
+
 /* ==========================================================================
    BUTTONS & LINKS (Sentence Case, Tactile Press, WCAG AAA Contrast)
    ========================================================================== */

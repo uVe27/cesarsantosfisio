@@ -8,48 +8,53 @@ const t = useTranslations(lang);
 const contactSchema = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact & Orientation Clinique | Cesar Santos",
+  "name": "Contact, Vulgarisation & Presse | Cesar Santos",
   "url": "https://cesarsantos.me/fr/contact",
   "inLanguage": "fr-FR"
 });
 ---
 
 <Layout 
-  title="Contact & Orientation Clinique | Cesar Santos" 
-  description="Contactez Cesar Santos pour une orientation clinique en physiothérapie intégrative, douleur persistante, exercice gradué ou collaborations scientifiques." 
+  title="Contact, Vulgarisation & Presse | Cesar Santos" 
+  description="Contactez Cesar Santos pour des collaborations scientifiques, interviews presse ou podcasts, conférences et suggestions d'articles sur la santé." 
   lang={lang} 
   canonicalPath="/fr/contact"
   schemaJson={contactSchema}
 >
   <div class="article-detail" style="max-width: 1000px;">
-    <span class="hero-subtitle">Contact Direct et Orientation</span>
+    <span class="hero-subtitle">Vulgarisation Scientifique, Presse & Collaborations</span>
     <h1 class="hero-title" style="margin-bottom: 30px;">
-      Physiothérapeute · Contact et Orientation Clinique
+      Physiothérapeute · Contact, Médias et Collaborations
     </h1>
 
     <div class="contact-layout">
       <!-- Media Kit Info -->
       <section aria-labelledby="collaboration-heading">
-        <h2 id="collaboration-heading" style="font-size: 1.3rem; margin-bottom: 15px;">
-          On discute ?
+        <h2 id="collaboration-heading" style="font-size: 1.35rem; margin-bottom: 15px;">
+          Échanger autour de la vulgarisation
         </h2>
-        <p style="color: var(--text-muted); margin-bottom: 25px;">
-          Je suis disponible pour répondre à vos questions sur la douleur, collaborer avec les médias, participer à des podcasts de santé ou animer des conférences de vulgarisation accessibles pour le grand public.
+        <p style="color: var(--text-muted); margin-bottom: 22px;">
+          Cet espace est exclusivement dédié à la vulgarisation scientifique sur la douleur persistante, la physiothérapie intégrative et la PNI. Écrivez-moi pour des interviews, podcasts, conférences éducatives ou propositions de sujets.
         </p>
-        <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px;" role="list">
+        <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;" role="list">
           <li style="display: flex; align-items: start; gap: 10px; font-size: 0.95rem;">
             <span style="color: var(--color-secondary); font-weight: bold;" aria-hidden="true">&#10003;</span>
-            <span>Conférences de vulgarisation sur la douleur et les habitudes de vie pour les entreprises ou associations.</span>
+            <span>Suggestions de sujets et questions générales sur les synthèses d'études publiées.</span>
           </li>
           <li style="display: flex; align-items: start; gap: 10px; font-size: 0.95rem;">
             <span style="color: var(--color-secondary); font-weight: bold;" aria-hidden="true">&#10003;</span>
-            <span>Interviews pour la radio, les podcasts, la télévision et la presse écrite.</span>
+            <span>Interviews pour la radio, les podcasts, la presse et conférences sur la résilience et la santé.</span>
           </li>
           <li style="display: flex; align-items: start; gap: 10px; font-size: 0.95rem;">
             <span style="color: var(--color-secondary); font-weight: bold;" aria-hidden="true">&#10003;</span>
-            <span>Rédaction et révision de contenus d'information éthiques et accessibles sur la santé.</span>
+            <span>Rédaction et révision de contenus éducatifs rigoureux et accessibles.</span>
           </li>
         </ul>
+
+        <div class="editorial-callout" style="margin: 0; padding: 18px 20px; font-size: 0.88rem; color: var(--text-muted);">
+          <strong style="color: var(--text-color); display: block; margin-bottom: 4px;">Cadre strictement éducatif</strong>
+          Aucune consultation clinique privée, aucun diagnostic ni traitement individuel ne sont proposés sur ce site. Pour tout symptôme persistant, consultez un professionnel de santé en exercice.
+        </div>
       </section>
 
       <!-- Contact Form / Action Box -->

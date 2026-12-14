@@ -134,7 +134,19 @@ export const routeTranslationMap: Record<string, Record<Locale, string>> = {
 
   'resonancia-edad-no-dolor': { es: 'resonancia-edad-no-dolor', en: 'mri-age-not-pain', fr: 'irm-age-pas-douleur' },
   'mri-age-not-pain': { es: 'resonancia-edad-no-dolor', en: 'mri-age-not-pain', fr: 'irm-age-pas-douleur' },
-  'irm-age-pas-douleur': { es: 'resonancia-edad-no-dolor', en: 'mri-age-not-pain', fr: 'irm-age-pas-douleur' }
+  'irm-age-pas-douleur': { es: 'resonancia-edad-no-dolor', en: 'mri-age-not-pain', fr: 'irm-age-pas-douleur' },
+
+  'ciatica-dolor-irradiado-pronostico': { es: 'ciatica-dolor-irradiado-pronostico', en: 'sciatica-radiating-pain-prognosis', fr: 'sciatique-douleur-irradiee-pronostic' },
+  'sciatica-radiating-pain-prognosis': { es: 'ciatica-dolor-irradiado-pronostico', en: 'sciatica-radiating-pain-prognosis', fr: 'sciatique-douleur-irradiee-pronostic' },
+  'sciatique-douleur-irradiee-pronostic': { es: 'ciatica-dolor-irradiado-pronostico', en: 'sciatica-radiating-pain-prognosis', fr: 'sciatique-douleur-irradiee-pronostic' },
+
+  'tendinopatias-fascitis-plantar-carga-progresiva': { es: 'tendinopatias-fascitis-plantar-carga-progresiva', en: 'tendinopathies-plantar-fasciitis-progressive-loading', fr: 'tendinopathies-fasciite-plantaire-charge-progressive' },
+  'tendinopathies-plantar-fasciitis-progressive-loading': { es: 'tendinopatias-fascitis-plantar-carga-progresiva', en: 'tendinopathies-plantar-fasciitis-progressive-loading', fr: 'tendinopathies-fasciite-plantaire-charge-progressive' },
+  'tendinopathies-fasciite-plantaire-charge-progressive': { es: 'tendinopatias-fascitis-plantar-carga-progresiva', en: 'tendinopathies-plantar-fasciitis-progressive-loading', fr: 'tendinopathies-fasciite-plantaire-charge-progressive' },
+
+  'pni-sueno-dolor-persistente': { es: 'pni-sueno-dolor-persistente', en: 'pni-sleep-persistent-pain', fr: 'pni-sommeil-douleur-persistante' },
+  'pni-sleep-persistent-pain': { es: 'pni-sueno-dolor-persistente', en: 'pni-sleep-persistent-pain', fr: 'pni-sommeil-douleur-persistante' },
+  'pni-sommeil-douleur-persistante': { es: 'pni-sueno-dolor-persistente', en: 'pni-sleep-persistent-pain', fr: 'pni-sommeil-douleur-persistante' }
 };
 
 export function getLocalizedPath(path: string, locale: Locale): string {

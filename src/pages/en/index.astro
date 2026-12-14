@@ -15,15 +15,15 @@ const enArticles = allArticles
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Cesar Santos | Integrative Physiotherapy, Pain Neuroscience & PNI",
-  "description": "Evidence-based physiotherapy for persistent pain, herniated discs, graded activity pacing, and Clinical Psychoneuroimmunology (PNI).",
+  "name": "Cesar Santos | Scientific Dissemination in Integrative Physiotherapy, Pain Neuroscience & PNI",
+  "description": "Evidence-based scientific dissemination on persistent pain, herniated discs, graded activity pacing, and Clinical Psychoneuroimmunology (PNI).",
   "medicalSpecialty": "Physiotherapy",
   "mainEntity": {
     "@type": "Person",
     "name": "Cesar Santos",
     "givenName": "Cesar",
     "familyName": "Santos",
-    "jobTitle": "Physiotherapist Specializing in Persistent Pain & Integrative Health",
+    "jobTitle": "Physiotherapist & Science Communicator in Persistent Pain and Integrative Health",
     "knowsAbout": [
       "Evidence-Based Musculoskeletal Physiotherapy",
       "Pain Neuroscience & Central Sensitization",
@@ -47,7 +47,7 @@ const faqSchema = {
       "name": "Can I exercise if I have a herniated disc or disc wear on my lumbar MRI?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Clinical evidence shows that herniated discs and disc dehydration appear in 35% of pain-free adults over 40. With an integrative physiotherapy plan and graded activity pacing, you can rebuild strength and move safely."
+        "text": "Yes. Clinical evidence shows that herniated discs and disc dehydration appear in 35% of pain-free adults over 40. Under an integrative physiotherapy framework and graded activity pacing, rebuilding movement progressively is safe."
       }
     },
     {
@@ -60,10 +60,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "How does Clinical Psychoneuroimmunology (PNI) integrate into physiotherapy?",
+      "name": "How does Clinical Psychoneuroimmunology (PNI) fit into understanding persistent pain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "PNI examines the interactions between the nervous, immune, and endocrine systems. In clinical practice, it helps evaluate sleep, circadian rhythms, chronic stress, and low-grade inflammation that influence tissue recovery and pain sensitivity."
+        "text": "PNI examines the interactions between the nervous, immune, and endocrine systems. It clarifies how sleep, circadian rhythms, sustained stress, and low-grade inflammation influence tissue recovery and pain sensitivity."
       }
     },
     {
@@ -81,21 +81,21 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 ---
 
 <Layout
-  title="Physiotherapist in Persistent Pain & PNI | Cesar Santos"
-  description="Evidence-based physiotherapy for persistent back pain, herniated discs, graded activity pacing, and Clinical Psychoneuroimmunology (PNI)."
+  title="Physiotherapist · Pain Science & PNI | Cesar Santos"
+  description="Evidence-based dissemination on integrative physiotherapy, persistent pain, herniated discs, graded exercise, and Clinical Psychoneuroimmunology (PNI)."
   lang={lang}
   canonicalPath="/en"
   schemaJson={schemaJson}
 >
-  <!-- Editorial Hero Section (No portrait duplication; patient-first clinical entry panel) -->
+  <!-- Editorial Hero Section (No portrait duplication; dissemination entry panel) -->
   <section class="hero-section" aria-labelledby="manifesto-heading">
     <div class="hero-grid">
       <div>
         <h1 id="manifesto-heading" class="hero-title">
-          Physiotherapist in persistent pain and integrative health
+          Physiotherapist and educator in persistent pain and integrative health
         </h1>
         <p class="hero-description">
-          If you have been dealing with back pain for months, worry about an MRI report, or feel that fear of movement holds back your daily life, we combine evidence-based physiotherapy, graded exercise, and Clinical Psychoneuroimmunology (PNI) to restore your autonomy.
+          If you have lived with back pain for months, worry about an MRI report, or feel that fear of movement holds back your daily life, I translate peer-reviewed research in integrative physiotherapy, graded exercise, and Clinical Psychoneuroimmunology (PNI) into practical, accessible guides.
         </p>
 
         <div class="hero-actions">
@@ -223,7 +223,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           </p>
         </div>
         <a href="/en/coping-guide" class="editorial-link">
-          Calculate graded exercise &rarr;
+          Explore educational movement guide &rarr;
         </a>
       </article>
 
@@ -232,11 +232,11 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <span class="condition-tag">Nerve chain</span>
           <h3 class="condition-title">Sciatica and radiating leg pain</h3>
           <p class="condition-desc">
-            Burning, tingling, or shooting discomfort traveling from the glute down the thigh and foot. We assess neurodynamic sensitivity and the functional source of irritation.
+            Burning, tingling, or shooting discomfort traveling from the glute down the thigh and foot. What clinical research shows about natural prognosis and gentle nerve mobility.
           </p>
         </div>
-        <a href="/en/contact" class="editorial-link">
-          Request clinical consultation &rarr;
+        <a href="/en/demystifying-pain/sciatica-radiating-pain-prognosis" class="editorial-link">
+          Read evidence on sciatica &rarr;
         </a>
       </article>
 
@@ -268,14 +268,14 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
       <article class="condition-row">
         <div>
-          <span class="condition-tag">Alarm system</span>
-          <h3 class="condition-title">Persistent pain lasting over 3 months</h3>
+          <span class="condition-tag">Alarm system and PNI</span>
+          <h3 class="condition-title">Persistent pain, sleep, and sensitization</h3>
           <p class="condition-desc">
-            Ongoing discomfort that continues despite rest or medication. We assess nervous system hypersensitivity alongside sleep and lifestyle load.
+            Ongoing discomfort lasting over 3 months despite rest or medication. How nervous system sensitization, sleep disruption, and daily habits interact.
           </p>
         </div>
-        <a href="/en/demystifying-pain/brain-brake-prefrontal-control" class="editorial-link">
-          Understand the pain alarm &rarr;
+        <a href="/en/demystifying-pain/pni-sleep-persistent-pain" class="editorial-link">
+          Read about sleep, PNI, and pain &rarr;
         </a>
       </article>
 
@@ -287,8 +287,8 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
             Sharp pain when raising your arm (rotator cuff), Achilles tendon stiffness, or morning heel pain. Tendons rebuild load tolerance through structured, progressive loading.
           </p>
         </div>
-        <a href="/en/coping-guide" class="editorial-link">
-          Load management strategies &rarr;
+        <a href="/en/demystifying-pain/tendinopathies-plantar-fasciitis-progressive-loading" class="editorial-link">
+          Read tendon loading guide &rarr;
         </a>
       </article>
     </div>
@@ -306,12 +306,12 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
             Treating only the exact spot that hurts often leads to recurring flare-ups. <strong>Integrative Health</strong> and <strong>Clinical Psychoneuroimmunology (PNI)</strong> evaluate the full map: how you move, how your nervous system reacts, how you sleep, and which daily habits keep your pain alarm active.
           </p>
           <a href="/en/about-me" class="editorial-link">
-            Clinical approach and credentials &rarr;
+            Read my story and credentials &rarr;
           </a>
           <div class="pillars-visual-wrap">
             <img
               src={`${import.meta.env.BASE_URL}images/manual_therapy_editorial.webp`}
-              alt="Targeted hands-on clinical physiotherapy mobilization of the upper back"
+              alt="Targeted manual physiotherapy mobilization of the upper back"
               class="pillars-visual-img"
               width="600"
               height="375"
@@ -324,10 +324,10 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <article class="pillar-card">
             <span class="card-number-tag">01 · Manual Therapy</span>
             <h3 style="font-size: 1.18rem; margin-bottom: 10px;">
-              Hands-on manual therapy
+              The role of manual therapy
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Targeted manual techniques to calm acute pain and ease stiff joints or guarded muscles. They provide an opening window of relief so you can begin moving with confidence.
+              Targeted manual techniques help modulate acute pain and ease stiff joints or guarded muscles in the short term. They create an opening window of relief to resume movement safely.
             </p>
           </article>
 
@@ -337,7 +337,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Therapeutic exercise and Pilates
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Properly dosed movement carries the strongest clinical backing. We design progressive routines to rebuild spinal strength, refine motor control, and restore trust in your body.
+              Properly dosed movement carries the strongest clinical backing. Progressive routines strengthen the spine, refine motor control, and rebuild confidence in physical capacity.
             </p>
           </article>
 
@@ -347,7 +347,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Clinical Psychoneuroimmunology (PNI)
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Pain interacts continuously with the rest of your physiology. Poor sleep, sustained stress, or low-grade inflammation lowers your pain threshold. PNI helps adjust these drivers for lasting results.
+              Pain interacts continuously with the rest of human physiology. Poor sleep, sustained stress, or low-grade inflammation lowers pain thresholds. PNI explains how caring for these drivers supports lasting recovery.
             </p>
           </article>
 
@@ -357,7 +357,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Pain neuroscience education
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Understanding what happens in your body physically alters how intense symptoms feel. Clear explanations around MRIs and tissue resilience help your brain turn down unnecessary threat signals.
+              Understanding what happens inside tissues physically alters how intense symptoms feel. Clear explanations around MRIs and tissue resilience help the brain dial down unnecessary threat signals.
             </p>
           </article>
         </div>
@@ -480,7 +480,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           Frequently asked questions on health and pain
         </h2>
         <p class="section-lead">
-          Direct answers grounded in biomedical literature for patients and clinicians.
+          Direct answers grounded in biomedical literature for general readers and healthcare professionals.
         </p>
       </div>
 
@@ -507,11 +507,11 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
         <details class="faq-item">
           <summary>
-            <span>How does Clinical Psychoneuroimmunology (PNI) fit into physiotherapy?</span>
+            <span>How does Clinical Psychoneuroimmunology (PNI) fit into understanding pain?</span>
             <span class="faq-toggle-icon" aria-hidden="true">+</span>
           </summary>
           <p class="faq-answer">
-            PNI studies the communication between nervous, immune, and endocrine systems. In clinical care, it helps assess sleep quality, circadian rhythm, chronic stress, and low-grade inflammation that shape tissue healing.
+            PNI studies the communication between nervous, immune, and endocrine systems. In integrative physiotherapy, it clarifies how sleep quality, circadian rhythm, chronic stress, and low-grade inflammation shape tissue healing.
           </p>
         </details>
 
@@ -528,24 +528,50 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Closing Editorial Visual CTA -->
+  <!-- Closing Editorial Newsletter & Collaborations Band -->
   <section class="closing-cta" aria-labelledby="closing-cta-heading">
     <div class="closing-cta-content">
       <div class="closing-cta-copy">
         <h2 id="closing-cta-heading" class="section-title" style="font-size: 1.75rem; margin-bottom: 10px;">
-          Looking for clinical guidance on your pain?
+          Receive each new evidence-based article
         </h2>
         <p class="section-lead" style="font-size: 0.96rem;">
-          Send a message with your questions or build your starting movement quota right now in the free coping guide.
+          I publish clear analyses on persistent pain, therapeutic exercise, and PNI backed by primary PubMed studies. Zero spam and zero commercial pitches.
         </p>
       </div>
-      <div class="closing-cta-actions">
-        <a href="/en/contact" class="btn-submit" style="width: auto;">
-          Contact Cesar Santos
-        </a>
-        <a href="/en/coping-guide" class="btn-link">
-          Open active coping guide &rarr;
-        </a>
+
+      <form id="newsletter-form-en" class="newsletter-form" novalidate>
+        <div class="newsletter-row">
+          <label for="newsletter-email-en" class="sr-only">Your email address</label>
+          <input
+            type="email"
+            id="newsletter-email-en"
+            name="email"
+            class="form-control"
+            placeholder="you@example.com"
+            autocomplete="email"
+            spellcheck="false"
+            required
+          />
+          <button type="submit" id="newsletter-submit-en" class="btn-submit">
+            Subscribe free &rarr;
+          </button>
+        </div>
+
+        <label class="newsletter-consent">
+          <input type="checkbox" id="newsletter-rgpd-en" required />
+          <span>
+            I agree to receive editorial updates under the <a href="/en/aviso-legal">Legal Notice &amp; Privacy Policy</a>. Unsubscribe anytime.
+          </span>
+        </label>
+
+        <div id="newsletter-error-en" class="form-inline-error" role="alert" aria-live="assertive"></div>
+        <div id="newsletter-success-en" class="newsletter-success" role="status" aria-live="polite"></div>
+      </form>
+
+      <div class="newsletter-secondary">
+        <span>Planning a podcast, talk, or educational collaboration?</span>
+        <a href="/en/contact">Write for press &amp; collaborations &rarr;</a>
       </div>
     </div>
     <div class="closing-cta-media">
@@ -575,6 +601,67 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           }
         });
       });
+
+      const nlForm = document.getElementById('newsletter-form-en');
+      if (nlForm) {
+        const emailInput = document.getElementById('newsletter-email-en');
+        const rgpdCheck = document.getElementById('newsletter-rgpd-en');
+        const submitBtn = document.getElementById('newsletter-submit-en');
+        const errBox = document.getElementById('newsletter-error-en');
+        const okBox = document.getElementById('newsletter-success-en');
+        const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbxxYxY2bqf-pdLvwzjmkkOB7pmqf_pAXmG67jsnudNHrIRkzHsL4KYEJn9JsJFyH9pxkg/exec';
+
+        nlForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          errBox.style.display = 'none';
+          errBox.textContent = '';
+          okBox.style.display = 'none';
+
+          const emailVal = emailInput.value.trim();
+          if (!emailVal || !emailVal.includes('@') || !emailVal.includes('.')) {
+            errBox.textContent = 'Enter a valid email address.';
+            errBox.style.display = 'block';
+            emailInput.focus();
+            return;
+          }
+          if (!rgpdCheck.checked) {
+            errBox.textContent = 'Check the privacy box to confirm your subscription.';
+            errBox.style.display = 'block';
+            rgpdCheck.focus();
+            return;
+          }
+
+          submitBtn.disabled = true;
+          const prevLabel = submitBtn.textContent;
+          submitBtn.textContent = 'Saving...';
+
+          try {
+            const formData = new FormData();
+            formData.append('email', emailVal);
+            formData.append('actividad', 'Newsletter Divulgativa');
+            formData.append('minutos_peor_dia', '0');
+            formData.append('cuota_semana_1', 'Subscription');
+            formData.append('idioma', 'en');
+
+            await fetch(GOOGLE_SHEET_URL, {
+              method: 'POST',
+              body: formData,
+              mode: 'no-cors'
+            });
+
+            emailInput.value = '';
+            rgpdCheck.checked = false;
+            okBox.textContent = 'Subscription recorded. You will receive an email when the next evidence-based article is published.';
+            okBox.style.display = 'block';
+          } catch (err) {
+            errBox.textContent = 'Unable to save your email right now. Please try again later.';
+            errBox.style.display = 'block';
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = prevLabel;
+          }
+        });
+      }
     });
   </script>
 </Layout>

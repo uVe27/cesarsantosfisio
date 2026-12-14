@@ -15,15 +15,15 @@ const frArticles = allArticles
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Cesar Santos | Kinésithérapie Intégrative, Neurosciences de la Douleur & PNI",
-  "description": "Physiothérapie basée sur la science pour les douleurs persistantes, hernies discales, exercice progressif et Psychoneuroimmunologie Clinique (PNI).",
+  "name": "Cesar Santos | Vulgarisation en Physiothérapie Intégrative, Neurosciences de la Douleur & PNI",
+  "description": "Vulgarisation scientifique en physiothérapie fondée sur les preuves, douleurs persistantes, hernies discales, exercice progressif et Psychoneuroimmunologie Clinique (PNI).",
   "medicalSpecialty": "Physiotherapy",
   "mainEntity": {
     "@type": "Person",
     "name": "Cesar Santos",
     "givenName": "Cesar",
     "familyName": "Santos",
-    "jobTitle": "Physiothérapeute Spécialiste en Douleur Persistante & Santé Intégrative",
+    "jobTitle": "Physiothérapeute & Vulgarisateur en Douleur Persistante et Santé Intégrative",
     "knowsAbout": [
       "Physiothérapie Musculosquelettique Basée sur les Preuves",
       "Neurosciences de la Douleur Persistante & Sensibilisation Centrale",
@@ -47,7 +47,7 @@ const faqSchema = {
       "name": "Puis-je faire du sport si j'ai une hernie discale ou une usure sur mon IRM ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. La recherche clinique montre que les hernies discales et la déshydratation discale sont présentes chez 35 % des adultes de plus de 40 ans sans aucune douleur. Avec un plan progressif et encadré, vous pouvez reprendre le mouvement en sécurité."
+        "text": "Oui. La recherche clinique montre que les hernies discales et la déshydratation discale sont présentes chez 35 % des adultes de plus de 40 ans sans aucune douleur. Dans une approche de physiothérapie intégrative et d'activité graduée (pacing), reprendre le mouvement progressivement reste sûr."
       }
     },
     {
@@ -60,10 +60,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "Comment la Psychoneuroimmunologie Clinique (PNI) s'intègre-t-elle en physiothérapie ?",
+      "name": "Comment la Psychoneuroimmunologie Clinique (PNI) éclaire-t-elle la douleur persistante ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La PNI étudie les liens entre les systèmes nerveux, immunitaire et endocrinien. Elle aide à évaluer le sommeil, le stress chronique et l'inflammation de bas grade qui influencent la récupération tissulaire."
+        "text": "La PNI étudie les liens entre les systèmes nerveux, immunitaire et endocrinien. Elle aide à comprendre comment le sommeil, le stress chronique et l'inflammation de bas grade influencent la récupération tissulaire et la sensibilité à la douleur."
       }
     },
     {
@@ -81,21 +81,21 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 ---
 
 <Layout
-  title="Physiothérapeute Douleur Persistante & PNI | Cesar Santos"
-  description="Physiothérapie basée sur les preuves pour douleurs persistantes, hernies discales, exercice gradué et Psychoneuroimmunologie Clinique (PNI)."
+  title="Physiothérapeute · Douleur & PNI | Cesar Santos"
+  description="Vulgarisation scientifique en physiothérapie intégrative, douleurs persistantes, hernies discales, exercice gradué et Psychoneuroimmunologie (PNI)."
   lang={lang}
   canonicalPath="/fr"
   schemaJson={schemaJson}
 >
-  <!-- Editorial Hero Section (No portrait duplication; patient-first clinical entry panel) -->
+  <!-- Editorial Hero Section (No portrait duplication; dissemination entry panel) -->
   <section class="hero-section" aria-labelledby="manifesto-heading">
     <div class="hero-grid">
       <div>
         <h1 id="manifesto-heading" class="hero-title">
-          Physiothérapeute en douleur persistante et santé intégrative
+          Physiothérapeute et vulgarisateur en douleur persistante et santé intégrative
         </h1>
         <p class="hero-description">
-          Si vous souffrez du dos depuis des mois, si le compte rendu d'une IRM vous inquiète ou si la peur du mouvement freine votre quotidien, nous associons physiothérapie fondée sur les preuves, exercice gradué et Psychoneuroimmunologie Clinique (PNI) pour restaurer votre autonomie.
+          Si vous souffrez du dos depuis des mois, si le compte rendu d'une IRM vous inquiète ou si la peur du mouvement freine votre quotidien, je traduis ici les études scientifiques actuelles sur la physiothérapie intégrative, l'exercice gradué et la Psychoneuroimmunologie Clinique (PNI) en repères clairs et pratiques.
         </p>
 
         <div class="hero-actions">
@@ -223,7 +223,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           </p>
         </div>
         <a href="/fr/guide-adaptation" class="editorial-link">
-          Calculer l'exercice gradué &rarr;
+          Explorer le repère éducatif de mouvement &rarr;
         </a>
       </article>
 
@@ -232,11 +232,11 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <span class="condition-tag">Chaîne nerveuse</span>
           <h3 class="condition-title">Sciatique et douleur irradiant dans la jambe</h3>
           <p class="condition-desc">
-            Brûlures, fourmillements ou décharges descendant du fessier vers la jambe et le pied. Nous évaluons la sensibilité neurodynamique et la cause fonctionnelle de l'irritation.
+            Brûlures, fourmillements ou décharges descendant du fessier vers la jambe et le pied. Ce que montrent les études sur l'évolution naturelle du nerf sciatique et la reprise du mouvement.
           </p>
         </div>
-        <a href="/fr/contact" class="editorial-link">
-          Demander une orientation clinique &rarr;
+        <a href="/fr/demystifier-la-douleur/sciatique-douleur-irradiee-pronostic" class="editorial-link">
+          Lire les preuves sur la sciatique &rarr;
         </a>
       </article>
 
@@ -268,14 +268,14 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
       <article class="condition-row">
         <div>
-          <span class="condition-tag">Système d'alarme</span>
-          <h3 class="condition-title">Douleur persistante depuis plus de 3 mois</h3>
+          <span class="condition-tag">Système d'alarme et PNI</span>
+          <h3 class="condition-title">Douleur persistante, sommeil et sensibilisation</h3>
           <p class="condition-desc">
-            Gênes prolongées qui résistent au repos ou aux antalgiques. Nous analysons l'hypersensibilité du système nerveux ainsi que le sommeil et les habitudes de vie.
+            Gênes prolongées au-delà de 3 mois malgré le repos ou les antalgiques. Comment interagissent la sensibilisation nerveuse, la qualité du sommeil et le rythme de vie.
           </p>
         </div>
-        <a href="/fr/demystifier-la-douleur/frein-cerveau-controle-prefrontal" class="editorial-link">
-          Comprendre l'alarme de la douleur &rarr;
+        <a href="/fr/demystifier-la-douleur/pni-sommeil-douleur-persistante" class="editorial-link">
+          Lire sur sommeil, PNI et douleur &rarr;
         </a>
       </article>
 
@@ -287,8 +287,8 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
             Douleur vive en levant le bras (coiffe des rotateurs), raideur du tendon d'Achille ou douleur au talon au réveil. Les tendons s'adaptent grâce à une mise en charge progressive.
           </p>
         </div>
-        <a href="/fr/guide-adaptation" class="editorial-link">
-          Stratégies de dosage de charge &rarr;
+        <a href="/fr/demystifier-la-douleur/tendinopathies-fasciite-plantaire-charge-progressive" class="editorial-link">
+          Lire le guide sur la charge tendineuse &rarr;
         </a>
       </article>
     </div>
@@ -306,12 +306,12 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
             Traiter uniquement le point douloureux conduit fréquemment à des rechutes. La <strong>Santé Intégrative</strong> et la <strong>Psychoneuroimmunologie Clinique (PNI)</strong> analysent l'ensemble : vos mouvements, la réactivité de votre système nerveux, votre sommeil et les facteurs quotidiens qui entretiennent l'alarme.
           </p>
           <a href="/fr/a-propos" class="editorial-link">
-            Parcours et méthode clinique &rarr;
+            Découvrir mon parcours et ma formation &rarr;
           </a>
           <div class="pillars-visual-wrap">
             <img
               src={`${import.meta.env.BASE_URL}images/manual_therapy_editorial.webp`}
-              alt="Thérapie manuelle clinique précise appliquée sur le haut du dos"
+              alt="Mobilisation manuelle physiothérapeutique ciblée sur le haut du dos"
               class="pillars-visual-img"
               width="600"
               height="375"
@@ -324,10 +324,10 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <article class="pillar-card">
             <span class="card-number-tag">01 · Thérapie Manuelle</span>
             <h3 style="font-size: 1.18rem; margin-bottom: 10px;">
-              Thérapie manuelle en cabinet
+              Le rôle de la thérapie manuelle
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Des techniques manuelles ciblées pour apaiser la douleur aiguë et lever les raideurs articulaires ou musculaires. Elles offrent un point de départ clair pour recommencer à bouger avec assurance.
+              Les techniques manuelles ciblées aident à moduler la douleur aiguë et à lever les raideurs articulaires ou musculaires à court terme. Elles ouvrent une fenêtre de soulagement utile pour reprendre le mouvement avec assurance.
             </p>
           </article>
 
@@ -337,7 +337,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Exercice thérapeutique et Pilates
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Le mouvement dosé avec précision possède le meilleur niveau de preuve clinique. Nous élaborons des exercices progressifs pour renforcer le dos, affiner le contrôle moteur et retrouver confiance dans votre corps.
+              Le mouvement dosé avec précision possède le meilleur niveau de preuve clinique. Une progression adaptée renforce la colonne, affine le contrôle moteur et redonne confiance dans la capacité physique du corps.
             </p>
           </article>
 
@@ -347,7 +347,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Psychoneuroimmunologie Clinique (PNI)
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              La douleur interagit en continu avec votre biologie. Un sommeil fragmenté, un stress prolongé ou une inflammation silencieuse abaissent votre seuil de tolérance. La PNI aide à rééquilibrer ces leviers.
+              La douleur interagit en continu avec l'ensemble de la biologie. Un sommeil fragmenté, un stress prolongé ou une inflammation silencieuse abaissent le seuil de tolérance. La PNI explique comment agir sur ces leviers au quotidien.
             </p>
           </article>
 
@@ -357,7 +357,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Éducation en sciences de la douleur
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Comprendre ce qui se passe dans votre organisme modifie concrètement la perception des symptômes. Déconstruire les idées reçues autour de l'IRM aide le cerveau à réduire les signaux d'alerte excessifs.
+              Comprendre ce qui se passe dans les tissus modifie concrètement la perception des symptômes. Déconstruire les idées reçues autour de l'IRM aide le cerveau à réduire les signaux d'alerte excessifs.
             </p>
           </article>
         </div>
@@ -480,7 +480,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           Questions fréquentes sur la santé et la douleur
         </h2>
         <p class="section-lead">
-          Réponses directes appuyées sur la littérature biomédicale pour les patients et les soignants.
+          Réponses directes appuyées sur la littérature biomédicale pour les lecteurs curieux et les professionnels de santé.
         </p>
       </div>
 
@@ -507,11 +507,11 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
         <details class="faq-item">
           <summary>
-            <span>Comment la Psychoneuroimmunologie Clinique (PNI) complète-t-elle la physiothérapie ?</span>
+            <span>Comment la Psychoneuroimmunologie Clinique (PNI) éclaire-t-elle la douleur persistante ?</span>
             <span class="faq-toggle-icon" aria-hidden="true">+</span>
           </summary>
           <p class="faq-answer">
-            La PNI étudie les échanges entre les systèmes nerveux, immunitaire et endocrinien. Elle aide à repérer les variables d'hygiène de vie (sommeil, rythme circadien, stress chronique, inflammation de bas grade) qui modulent la récupération des tissus.
+            La PNI étudie les échanges entre les systèmes nerveux, immunitaire et endocrinien. En physiothérapie intégrative, elle aide à comprendre comment le sommeil, le rythme circadien, le stress chronique et l'inflammation de bas grade modulent la récupération des tissus.
           </p>
         </details>
 
@@ -528,24 +528,50 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Closing Editorial Visual CTA -->
+  <!-- Closing Editorial Newsletter & Collaborations Band -->
   <section class="closing-cta" aria-labelledby="closing-cta-heading">
     <div class="closing-cta-content">
       <div class="closing-cta-copy">
         <h2 id="closing-cta-heading" class="section-title" style="font-size: 1.75rem; margin-bottom: 10px;">
-          Besoin d'une orientation clinique sur votre situation ?
+          Recevez chaque nouvel article fondé sur les preuves
         </h2>
         <p class="section-lead" style="font-size: 0.96rem;">
-          Écrivez-moi vos questions ou calculez dès maintenant votre quota de reprise dans le guide gratuit d'adaptation active.
+          Je publie des synthèses claires sur la douleur persistante, l'exercice thérapeutique et la PNI appuyées sur des études PubMed. Sans spam ni sollicitation commerciale.
         </p>
       </div>
-      <div class="closing-cta-actions">
-        <a href="/fr/contact" class="btn-submit" style="width: auto;">
-          Contacter Cesar Santos
-        </a>
-        <a href="/fr/guide-adaptation" class="btn-link">
-          Ouvrir le guide d'adaptation &rarr;
-        </a>
+
+      <form id="newsletter-form-fr" class="newsletter-form" novalidate>
+        <div class="newsletter-row">
+          <label for="newsletter-email-fr" class="sr-only">Votre adresse e-mail</label>
+          <input
+            type="email"
+            id="newsletter-email-fr"
+            name="email"
+            class="form-control"
+            placeholder="vous@exemple.fr"
+            autocomplete="email"
+            spellcheck="false"
+            required
+          />
+          <button type="submit" id="newsletter-submit-fr" class="btn-submit">
+            S'abonner gratuitement &rarr;
+          </button>
+        </div>
+
+        <label class="newsletter-consent">
+          <input type="checkbox" id="newsletter-rgpd-fr" required />
+          <span>
+            J'accepte de recevoir les nouveautés éditoriales selon les <a href="/fr/aviso-legal">Mentions Légales et Politique de Confidentialité</a>. Désinscription en un clic.
+          </span>
+        </label>
+
+        <div id="newsletter-error-fr" class="form-inline-error" role="alert" aria-live="assertive"></div>
+        <div id="newsletter-success-fr" class="newsletter-success" role="status" aria-live="polite"></div>
+      </form>
+
+      <div class="newsletter-secondary">
+        <span>Un podcast, une conférence ou une collaboration éducative ?</span>
+        <a href="/fr/contact">Écrire pour presse &amp; collaborations &rarr;</a>
       </div>
     </div>
     <div class="closing-cta-media">
@@ -575,6 +601,67 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           }
         });
       });
+
+      const nlForm = document.getElementById('newsletter-form-fr');
+      if (nlForm) {
+        const emailInput = document.getElementById('newsletter-email-fr');
+        const rgpdCheck = document.getElementById('newsletter-rgpd-fr');
+        const submitBtn = document.getElementById('newsletter-submit-fr');
+        const errBox = document.getElementById('newsletter-error-fr');
+        const okBox = document.getElementById('newsletter-success-fr');
+        const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbxxYxY2bqf-pdLvwzjmkkOB7pmqf_pAXmG67jsnudNHrIRkzHsL4KYEJn9JsJFyH9pxkg/exec';
+
+        nlForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          errBox.style.display = 'none';
+          errBox.textContent = '';
+          okBox.style.display = 'none';
+
+          const emailVal = emailInput.value.trim();
+          if (!emailVal || !emailVal.includes('@') || !emailVal.includes('.')) {
+            errBox.textContent = 'Veuillez saisir une adresse e-mail valide.';
+            errBox.style.display = 'block';
+            emailInput.focus();
+            return;
+          }
+          if (!rgpdCheck.checked) {
+            errBox.textContent = 'Cochez la case de confidentialité pour confirmer votre inscription.';
+            errBox.style.display = 'block';
+            rgpdCheck.focus();
+            return;
+          }
+
+          submitBtn.disabled = true;
+          const prevLabel = submitBtn.textContent;
+          submitBtn.textContent = 'Enregistrement...';
+
+          try {
+            const formData = new FormData();
+            formData.append('email', emailVal);
+            formData.append('actividad', 'Newsletter Divulgativa');
+            formData.append('minutos_peor_dia', '0');
+            formData.append('cuota_semana_1', 'Abonnement');
+            formData.append('idioma', 'fr');
+
+            await fetch(GOOGLE_SHEET_URL, {
+              method: 'POST',
+              body: formData,
+              mode: 'no-cors'
+            });
+
+            emailInput.value = '';
+            rgpdCheck.checked = false;
+            okBox.textContent = 'Inscription enregistrée. Vous recevrez un message lors de la publication du prochain article scientifique.';
+            okBox.style.display = 'block';
+          } catch (err) {
+            errBox.textContent = 'Impossible d\'enregistrer votre adresse pour le moment. Réessayez plus tard.';
+            errBox.style.display = 'block';
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = prevLabel;
+          }
+        });
+      }
     });
   </script>
 </Layout>

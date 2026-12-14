@@ -15,15 +15,15 @@ const esArticles = allArticles
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Cesar Santos | Fisioterapia Integrativa, Neurociencia del Dolor y PNI",
-  "description": "Fisioterapia basada en evidencia para el dolor persistente, hernia discal, ejercicios de actividad graduada y Psiconeuroinmunología Clínica (PNI).",
+  "name": "Cesar Santos | Divulgación en Fisioterapia Integrativa, Neurociencia del Dolor y PNI",
+  "description": "Divulgación científica en fisioterapia basada en evidencia, dolor persistente, hernias discales, ejercicio graduado y Psiconeuroinmunología Clínica (PNI).",
   "medicalSpecialty": "Physiotherapy",
   "mainEntity": {
     "@type": "Person",
     "name": "Cesar Santos",
     "givenName": "Cesar",
     "familyName": "Santos",
-    "jobTitle": "Fisioterapeuta Especialista en Dolor Persistente y Salud Integrativa",
+    "jobTitle": "Fisioterapeuta y Divulgador en Dolor Persistente y Salud Integrativa",
     "knowsAbout": [
       "Fisioterapia Musculoesquelética Basada en Evidencia",
       "Neurociencia del Dolor Persistente y Sensibilización Central",
@@ -47,7 +47,7 @@ const faqSchema = {
       "name": "¿Puedo hacer ejercicio si tengo una hernia discal o desgaste en la resonancia lumbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, rotundamente. La evidencia científica demuestra que las hernias discales y las deshidrataciones son hallazgos habituales en el 35% de personas de 40 años sin dolor de espalda. Con un plan de fisioterapia integrativa y ejercicio graduado (pacing), puedes recuperar tu movimiento con total seguridad."
+        "text": "Sí, rotundamente. La evidencia científica demuestra que las hernias discales y las deshidrataciones son hallazgos habituales en el 35 % de personas mayores de 40 años sin dolor de espalda. Con un enfoque de fisioterapia integrativa y ejercicio graduado (pacing), recuperar el movimiento de forma progresiva es seguro."
       }
     },
     {
@@ -60,10 +60,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "¿Cómo ayuda la Psiconeuroinmunología Clínica (PNI) en la consulta de fisioterapia?",
+      "name": "¿Cómo ayuda la Psiconeuroinmunología Clínica (PNI) en el abordaje del dolor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La PNI analiza las relaciones entre el sistema nervioso, inmune y endocrino. Evalúa factores del estilo de vida (sueño, estrés crónico, nutrición e inflamación de bajo grado) que condicionan la hipersensibilidad del dolor muscular y articular."
+        "text": "La PNI analiza las relaciones entre el sistema nervioso, inmune y endocrino. Permite comprender cómo factores del estilo de vida como el sueño, el estrés mantenido, la alimentación y la inflamación de bajo grado condicionan la hipersensibilidad del dolor muscular y articular."
       }
     },
     {
@@ -81,21 +81,21 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 ---
 
 <Layout
-  title="Fisioterapeuta en Dolor Persistente y PNI | Cesar Santos"
-  description="Fisioterapia basada en evidencia para dolor persistente, hernias discales, ejercicio graduado y Psiconeuroinmunología Clínica (PNI)."
+  title="Fisioterapeuta y Divulgación en Dolor y PNI | Cesar Santos"
+  description="Divulgación científica en fisioterapia integrativa, dolor persistente, hernias discales, ejercicio graduado y Psiconeuroinmunología Clínica (PNI)."
   lang={lang}
   canonicalPath="/"
   schemaJson={schemaJson}
 >
-  <!-- Editorial Hero Section (No portrait duplication; patient-first clinical entry panel) -->
+  <!-- Editorial Hero Section (No portrait duplication; dissemination entry panel) -->
   <section class="hero-section" aria-labelledby="manifesto-heading">
     <div class="hero-grid">
       <div>
         <h1 id="manifesto-heading" class="hero-title">
-          Fisioterapeuta en dolor persistente y salud integrativa
+          Fisioterapeuta y divulgador en dolor persistente y salud integrativa
         </h1>
         <p class="hero-description">
-          Si llevas meses lidiando con dolor de espalda, te preocupa el informe de una resonancia o el miedo a recaer limita tu vida diaria, trabajamos con fisioterapia basada en evidencia, ejercicio terapéutico graduado y Psiconeuroinmunología Clínica (PNI) para recuperar tu autonomía.
+          Si llevas meses conviviendo con dolor de espalda, te preocupa el informe de una resonancia o el miedo a moverte frena tu día a día, aquí traduzco la evidencia científica actual sobre fisioterapia integrativa, ejercicio graduado y Psiconeuroinmunología Clínica (PNI) en herramientas claras y prácticas.
         </p>
 
         <div class="hero-actions">
@@ -223,7 +223,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           </p>
         </div>
         <a href={getLocalizedPath('/guia-afrontamiento', lang)} class="editorial-link">
-          Calcular ejercicio graduado &rarr;
+          Explorar pauta educativa de movimiento &rarr;
         </a>
       </article>
 
@@ -232,11 +232,11 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <span class="condition-tag">Cadena nerviosa</span>
           <h3 class="condition-title">Ciática y dolor irradiado a la pierna</h3>
           <p class="condition-desc">
-            Quemazón, hormigueo o calambres que descienden por el glúteo hacia la pierna o el pie. Evaluamos la sensibilidad del tejido nervioso y el origen funcional de la irritación.
+            Quemazón, hormigueo o calambres que bajan desde el glúteo hacia la pierna o el pie. Qué dice la evidencia sobre el pronóstico natural del nervio ciático y el movimiento seguro.
           </p>
         </div>
-        <a href={getLocalizedPath('/contacto', lang)} class="editorial-link">
-          Consultar valoración clínica &rarr;
+        <a href={getLocalizedPath('/desmitificando-el-dolor/ciatica-dolor-irradiado-pronostico', lang)} class="editorial-link">
+          Leer evidencia sobre ciática &rarr;
         </a>
       </article>
 
@@ -268,14 +268,14 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
       <article class="condition-row">
         <div>
-          <span class="condition-tag">Sistema de alarma</span>
-          <h3 class="condition-title">Dolor persistente que se prolonga meses</h3>
+          <span class="condition-tag">Sistema de alarma y PNI</span>
+          <h3 class="condition-title">Dolor persistente, sueño y sensibilización</h3>
           <p class="condition-desc">
-            Molestias continuadas de más de 3 meses que persisten pese al reposo o los fármacos. Analizamos la sensibilización del sistema nervioso y los factores del estilo de vida que la mantienen.
+            Molestias continuadas de más de 3 meses que persisten pese al reposo o los fármacos. Cómo interactúan la sensibilización nerviosa, el descanso nocturno y el estilo de vida.
           </p>
         </div>
-        <a href={getLocalizedPath('/desmitificando-el-dolor/freno-cerebro-control-prefrontal', lang)} class="editorial-link">
-          Entender la alarma del dolor &rarr;
+        <a href={getLocalizedPath('/desmitificando-el-dolor/pni-sueno-dolor-persistente', lang)} class="editorial-link">
+          Leer sobre sueño, PNI y dolor &rarr;
         </a>
       </article>
 
@@ -287,8 +287,8 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
             Dolor punzante al elevar el brazo (manguito rotador), en el tendón de Aquiles o al apoyar el talón por la mañana. Los tendones recuperan su capacidad mediante carga progresiva bien medida.
           </p>
         </div>
-        <a href={getLocalizedPath('/guia-afrontamiento', lang)} class="editorial-link">
-          Estrategias de dosificación de carga &rarr;
+        <a href={getLocalizedPath('/desmitificando-el-dolor/tendinopatias-fascitis-plantar-carga-progresiva', lang)} class="editorial-link">
+          Leer guía de carga en tendones &rarr;
         </a>
       </article>
     </div>
@@ -306,12 +306,12 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
             Cuando el tratamiento se limita únicamente al punto exacto que duele, la molestia suele reaparecer al cabo de unas semanas. La <strong>Salud Integrativa</strong> y la <strong>Psiconeuroinmunología Clínica (PNI)</strong> analizan el conjunto completo: cómo se mueve tu cuerpo, cómo responde tu sistema nervioso, cómo descansas y qué hábitos diarios mantienen encendida la señal de alarma.
           </p>
           <a href={getLocalizedPath('/sobre-mi', lang)} class="editorial-link">
-            Cómo trabajo y formación clínica &rarr;
+            Conoce mi historia y formación &rarr;
           </a>
           <div class="pillars-visual-wrap">
             <img
               src={`${import.meta.env.BASE_URL}images/manual_therapy_editorial.webp`}
-              alt="Terapia manual clínica de precisión aplicada en la espalda superior en camilla"
+              alt="Movilización manual fisioterápica aplicada en la región torácica"
               class="pillars-visual-img"
               width="600"
               height="375"
@@ -324,10 +324,10 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           <article class="pillar-card">
             <span class="card-number-tag">01 · Terapia Manual</span>
             <h3 style="font-size: 1.18rem; margin-bottom: 10px;">
-              Terapia manual en camilla
+              El papel de la terapia manual
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Técnicas manuales precisas para calmar el dolor agudo y liberar articulaciones o músculos tensos. Sirven como punto de partida para ganar alivio inmediato y empezar a moverte con seguridad.
+              Las técnicas manuales precisas ayudan a modular el dolor agudo y reducir la rigidez articular o muscular a corto plazo. Abren una ventana de alivio útil para retomar el movimiento con seguridad.
             </p>
           </article>
 
@@ -337,7 +337,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Ejercicio terapéutico y Pilates
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              El movimiento bien dosificado es la herramienta con mayor respaldo científico. Diseñamos pautas progresivas para fortalecer tu columna, mejorar el control motor y demostrarle a tu cuerpo toda su capacidad.
+              El movimiento bien dosificado es la intervención con mayor respaldo científico. La progresión controlada fortalece la columna, afina el control motor y devuelve confianza en la capacidad física del cuerpo.
             </p>
           </article>
 
@@ -347,7 +347,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Psiconeuroinmunología Clínica (PNI)
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              El dolor convive con el resto de tu biología. Dormir mal, sostener estrés continuo o arrastrar inflamación silenciosa amplifica cualquier síntoma. Con la PNI ajustamos estos factores para consolidar la mejoría.
+              El dolor convive con el resto de la biología. Dormir mal, sostener estrés continuo o arrastrar inflamación silenciosa amplifica cualquier síntoma. La PNI explica cómo cuidar estos factores para consolidar la recuperación.
             </p>
           </article>
 
@@ -357,7 +357,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
               Educación en ciencia del dolor
             </h3>
             <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Comprender lo que ocurre en tus tejidos cambia físicamente la intensidad con la que lo percibes. Desmontamos mitos sobre resonancias o espaldas frágiles para que tu cerebro baje el volumen de la alarma.
+              Comprender lo que ocurre en los tejidos cambia físicamente la intensidad con la que se percibe una molestia. Contrastar los mitos sobre resonancias o espaldas frágiles ayuda al cerebro a bajar el volumen de la alarma.
             </p>
           </article>
         </div>
@@ -480,7 +480,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           Preguntas frecuentes sobre salud y dolor
         </h2>
         <p class="section-lead">
-          Respuestas directas basadas en la evidencia biomédica para pacientes y profesionales sanitarios.
+          Respuestas directas basadas en la evidencia biomédica para lectores curiosos y profesionales sanitarios.
         </p>
       </div>
 
@@ -507,11 +507,11 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
         <details class="faq-item">
           <summary>
-            <span>¿Cómo se integra la Psiconeuroinmunología Clínica (PNI) en la fisioterapia habitual?</span>
+            <span>¿Cómo se integra la Psiconeuroinmunología Clínica (PNI) en el abordaje del dolor?</span>
             <span class="faq-toggle-icon" aria-hidden="true">+</span>
           </summary>
           <p class="faq-answer">
-            La PNI estudia las interacciones entre el sistema nervioso, el sistema inmune y el sistema endocrino. En consulta permite evaluar variables del estilo de vida (sueño, ritmos circadianos, estrés crónico e inflamación de bajo grado) que condicionan la recuperación de los tejidos.
+            La PNI estudia las interacciones entre el sistema nervioso, el sistema inmune y el sistema endocrino. En fisioterapia integrativa permite comprender cómo el sueño, los ritmos circadianos, el estrés sostenido y la inflamación de bajo grado condicionan la recuperación de los tejidos.
           </p>
         </details>
 
@@ -528,24 +528,50 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Closing Editorial Visual CTA -->
+  <!-- Closing Editorial Newsletter & Collaborations Band -->
   <section class="closing-cta" aria-labelledby="closing-cta-heading">
     <div class="closing-cta-content">
       <div class="closing-cta-copy">
         <h2 id="closing-cta-heading" class="section-title" style="font-size: 1.75rem; margin-bottom: 10px;">
-          ¿Quieres orientación clínica sobre tu caso?
+          Recibe cada nuevo artículo con rigor científico
         </h2>
         <p class="section-lead" style="font-size: 0.96rem;">
-          Cuéntame tu situación o empieza ahora mismo diseñando tu plan progresivo de movimiento en la guía gratuita.
+          Publico análisis claros sobre dolor persistente, ejercicio terapéutico y PNI respaldados por estudios primarios de PubMed. Sin spam ni mensajes comerciales.
         </p>
       </div>
-      <div class="closing-cta-actions">
-        <a href={getLocalizedPath('/contacto', lang)} class="btn-submit" style="width: auto;">
-          Contactar con Cesar Santos
-        </a>
-        <a href={getLocalizedPath('/guia-afrontamiento', lang)} class="btn-link">
-          Ir a la guía de afrontamiento &rarr;
-        </a>
+
+      <form id="newsletter-form-es" class="newsletter-form" novalidate>
+        <div class="newsletter-row">
+          <label for="newsletter-email-es" class="sr-only">Tu correo electrónico</label>
+          <input
+            type="email"
+            id="newsletter-email-es"
+            name="email"
+            class="form-control"
+            placeholder="tu.correo@ejemplo.com"
+            autocomplete="email"
+            spellcheck="false"
+            required
+          />
+          <button type="submit" id="newsletter-submit-es" class="btn-submit">
+            Suscribirme gratis &rarr;
+          </button>
+        </div>
+
+        <label class="newsletter-consent">
+          <input type="checkbox" id="newsletter-rgpd-es" required />
+          <span>
+            Acepto recibir novedades editoriales según el <a href={getLocalizedPath('/aviso-legal', lang)}>Aviso Legal y Política de Privacidad</a>. Baja en un clic.
+          </span>
+        </label>
+
+        <div id="newsletter-error-es" class="form-inline-error" role="alert" aria-live="assertive"></div>
+        <div id="newsletter-success-es" class="newsletter-success" role="status" aria-live="polite"></div>
+      </form>
+
+      <div class="newsletter-secondary">
+        <span>¿Organizas un podcast, ponencia o colaboración divulgativa?</span>
+        <a href={getLocalizedPath('/contacto', lang)}>Escribir para prensa y colaboraciones &rarr;</a>
       </div>
     </div>
     <div class="closing-cta-media">
@@ -575,6 +601,67 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           }
         });
       });
+
+      const nlForm = document.getElementById('newsletter-form-es');
+      if (nlForm) {
+        const emailInput = document.getElementById('newsletter-email-es');
+        const rgpdCheck = document.getElementById('newsletter-rgpd-es');
+        const submitBtn = document.getElementById('newsletter-submit-es');
+        const errBox = document.getElementById('newsletter-error-es');
+        const okBox = document.getElementById('newsletter-success-es');
+        const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbxxYxY2bqf-pdLvwzjmkkOB7pmqf_pAXmG67jsnudNHrIRkzHsL4KYEJn9JsJFyH9pxkg/exec';
+
+        nlForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          errBox.style.display = 'none';
+          errBox.textContent = '';
+          okBox.style.display = 'none';
+
+          const emailVal = emailInput.value.trim();
+          if (!emailVal || !emailVal.includes('@') || !emailVal.includes('.')) {
+            errBox.textContent = 'Introduce una dirección de correo electrónico válida.';
+            errBox.style.display = 'block';
+            emailInput.focus();
+            return;
+          }
+          if (!rgpdCheck.checked) {
+            errBox.textContent = 'Marca la casilla de privacidad para confirmar tu suscripción.';
+            errBox.style.display = 'block';
+            rgpdCheck.focus();
+            return;
+          }
+
+          submitBtn.disabled = true;
+          const prevLabel = submitBtn.textContent;
+          submitBtn.textContent = 'Guardando...';
+
+          try {
+            const formData = new FormData();
+            formData.append('email', emailVal);
+            formData.append('actividad', 'Newsletter Divulgativa');
+            formData.append('minutos_peor_dia', '0');
+            formData.append('cuota_semana_1', 'Suscripción');
+            formData.append('idioma', 'es');
+
+            await fetch(GOOGLE_SHEET_URL, {
+              method: 'POST',
+              body: formData,
+              mode: 'no-cors'
+            });
+
+            emailInput.value = '';
+            rgpdCheck.checked = false;
+            okBox.textContent = 'Suscripción registrada. Recibirás un aviso cuando publique el próximo artículo con evidencia científica.';
+            okBox.style.display = 'block';
+          } catch (err) {
+            errBox.textContent = 'No se ha podido registrar el correo en este momento. Inténtalo de nuevo más tarde.';
+            errBox.style.display = 'block';
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = prevLabel;
+          }
+        });
+      }
     });
   </script>
 </Layout>

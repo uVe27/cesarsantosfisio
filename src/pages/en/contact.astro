@@ -8,48 +8,53 @@ const t = useTranslations(lang);
 const contactSchema = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact & Clinical Orientation | Cesar Santos",
+  "name": "Contact, Media & Collaborations | Cesar Santos",
   "url": "https://cesarsantos.me/en/contact",
   "inLanguage": "en-US"
 });
 ---
 
 <Layout 
-  title="Contact & Clinical Orientation | Cesar Santos" 
-  description="Contact Cesar Santos for clinical guidance on integrative physiotherapy, persistent back pain, therapeutic exercise, or scientific collaborations." 
+  title="Contact, Media & Collaborations | Cesar Santos" 
+  description="Contact Cesar Santos for science communication collaborations, podcast interviews, educational talks, or article topic suggestions." 
   lang={lang} 
   canonicalPath="/en/contact"
   schemaJson={contactSchema}
 >
   <div class="article-detail" style="max-width: 1000px;">
-    <span class="hero-subtitle">Direct Contact & Orientation</span>
+    <span class="hero-subtitle">Science Communication, Media & Speaking</span>
     <h1 class="hero-title" style="margin-bottom: 30px;">
-      Physiotherapist · Contact & Clinical Orientation
+      Physiotherapist · Contact, Media & Collaborations
     </h1>
 
     <div class="contact-layout">
       <!-- Media Kit Info -->
       <section aria-labelledby="collaboration-heading">
-        <h2 id="collaboration-heading" style="font-size: 1.3rem; margin-bottom: 15px;">
-          Let's talk!
+        <h2 id="collaboration-heading" style="font-size: 1.35rem; margin-bottom: 15px;">
+          Get in touch
         </h2>
-        <p style="color: var(--text-muted); margin-bottom: 25px;">
-          I am available to answer your questions about pain, collaborate with media, participate in health podcasts, or give accessible health talks for the general public.
+        <p style="color: var(--text-muted); margin-bottom: 22px;">
+          This platform is dedicated strictly to science communication on persistent pain, integrative physiotherapy, and PNI. Feel free to write for media interviews, podcasts, educational talks, or article suggestions.
         </p>
-        <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px;" role="list">
+        <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;" role="list">
           <li style="display: flex; align-items: start; gap: 10px; font-size: 0.95rem;">
             <span style="color: var(--color-secondary); font-weight: bold;" aria-hidden="true">&#10003;</span>
-            <span>Educational talks about pain and habits for companies or local groups.</span>
+            <span>Topic suggestions and general questions on published evidence summaries.</span>
           </li>
           <li style="display: flex; align-items: start; gap: 10px; font-size: 0.95rem;">
             <span style="color: var(--color-secondary); font-weight: bold;" aria-hidden="true">&#10003;</span>
-            <span>Interviews for radio, podcasts, television, and print media.</span>
+            <span>Interviews for radio, podcasts, press, and talks on resilience and pain science.</span>
           </li>
           <li style="display: flex; align-items: start; gap: 10px; font-size: 0.95rem;">
             <span style="color: var(--color-secondary); font-weight: bold;" aria-hidden="true">&#10003;</span>
-            <span>Writing and reviewing ethical, accessible health information content.</span>
+            <span>Writing and reviewing ethical, accessible health education material.</span>
           </li>
         </ul>
+
+        <div class="editorial-callout" style="margin: 0; padding: 18px 20px; font-size: 0.88rem; color: var(--text-muted);">
+          <strong style="color: var(--text-color); display: block; margin-bottom: 4px;">Strictly educational scope</strong>
+          No private clinical consultations, diagnoses, or individualized treatment plans are offered through this website. For persistent symptoms or red flags, consult a practicing clinician in person.
+        </div>
       </section>
 
       <!-- Contact Form / Action Box -->

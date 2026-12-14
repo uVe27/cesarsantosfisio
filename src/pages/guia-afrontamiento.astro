@@ -334,13 +334,13 @@ const guideSchema = JSON.stringify({
             doc.setTextColor(100, 100, 100);
             doc.text('Salud Integrativa, Ejercicio Terapéutico y Neurobiología del Dolor', textStartX, 30);
 
-            // Patient Metadata right
+            // Reader Metadata right
             doc.setFontSize(8.5);
             doc.setTextColor(50, 50, 50);
             doc.setFont('helvetica', 'bold');
             doc.text(`Fecha: ${todayDate}`, 195, 18, { align: 'right' });
             doc.setFont('helvetica', 'normal');
-            doc.text(`Paciente: ${email}`, 195, 25, { align: 'right' });
+            doc.text(`Destinatario: ${email}`, 195, 25, { align: 'right' });
 
             // Horizontal Separator Line (#336367)
             doc.setDrawColor(51, 99, 103);
@@ -377,7 +377,7 @@ const guideSchema = JSON.stringify({
             doc.setFont('helvetica', 'bold');
             doc.text('Fase de Reentrenamiento', 18, 79);
             doc.text('Cuota Diaria', 85, 79);
-            doc.text('Instrucción Clínica', 125, 79);
+            doc.text('Pauta Orientativa', 125, 79);
 
             // Row 1
             doc.setFillColor(255, 255, 255);
@@ -440,13 +440,15 @@ const guideSchema = JSON.stringify({
             // Footer
             doc.setDrawColor(51, 99, 103);
             doc.setLineWidth(0.5);
-            doc.line(15, 270, 195, 270);
+            doc.line(15, 266, 195, 266);
 
             doc.setTextColor(100, 100, 100);
-            doc.setFontSize(8);
+            doc.setFontSize(7.5);
             doc.setFont('helvetica', 'normal');
-            doc.text('Cesar Santos · Fisioterapia y Salud | Grado Fisioterapia (Escuela Universitaria de Fisioterapia de la ONCE · UAM)', 15, 276);
-            doc.text('Documento Oficial de Afrontamiento Activo', 195, 276, { align: 'right' });
+            doc.text('Cesar Santos · Divulgación en Fisioterapia y Salud Integrativa (Escuela Universitaria de Fisioterapia de la ONCE · UAM)', 15, 272);
+            doc.text('Guía Divulgativa de Uso Educativo', 195, 272, { align: 'right' });
+            doc.setFontSize(7);
+            doc.text('Material estrictamente educativo basado en literatura científica. No sustituye valoración ni diagnóstico sanitario individualizado.', 15, 278);
 
             // Direct Save Download
             doc.save(`Pauta_Afrontamiento_CesarSantos_${activity.replace(/\s+/g, '_')}.pdf`);
