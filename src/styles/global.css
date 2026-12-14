@@ -809,31 +809,85 @@ a:hover {
 .conditions-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 0 48px;
+  gap: 20px 24px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 860px) {
   .conditions-grid {
     grid-template-columns: 1fr;
   }
 }
 
 .condition-row {
-  padding: 26px 0;
-  border-top: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 152px 1fr;
+  align-items: stretch;
+  transition: border-color 0.2s ease, transform 0.25s var(--ease-out-expo);
+}
+
+.condition-row:hover {
+  border-color: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+.dark .condition-row {
+  background-color: var(--bg-card);
+}
+
+.condition-media {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 148px;
+  overflow: hidden;
+  background-color: var(--bg-muted);
+  border-right: 1px solid var(--border-color);
+}
+
+.condition-media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s var(--ease-out-expo);
+}
+
+.condition-row:hover .condition-media-img {
+  transform: scale(1.04);
+}
+
+.condition-body {
+  padding: 18px 20px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px;
+}
+
+@media (max-width: 520px) {
+  .condition-row {
+    grid-template-columns: 1fr;
+  }
+
+  .condition-media {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
 }
 
 .condition-tag {
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 600;
   color: var(--color-secondary);
   letter-spacing: 0.03em;
   display: block;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .dark .condition-tag {
@@ -841,16 +895,17 @@ a:hover {
 }
 
 .condition-title {
-  font-size: 1.24rem;
-  margin-bottom: 8px;
+  font-size: 1.12rem;
+  margin-bottom: 6px;
   color: var(--text-color);
   font-weight: 600;
+  line-height: 1.28;
 }
 
 .condition-desc {
-  font-size: 0.93rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
-  line-height: 1.62;
+  line-height: 1.55;
 }
 
 .editorial-link {
@@ -930,6 +985,32 @@ a:hover {
   background-color: var(--bg-card);
 }
 
+.pillar-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.pillar-icon-box {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-muted);
+  color: var(--color-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dark .pillar-icon-box {
+  color: var(--color-secondary-light);
+  background-color: rgba(104, 176, 183, 0.1);
+}
+
 .card-number-tag {
   font-family: var(--font-family);
   font-size: 0.76rem;
@@ -937,7 +1018,7 @@ a:hover {
   letter-spacing: 0.04em;
   color: var(--color-secondary);
   display: inline-block;
-  margin-bottom: 10px;
+  margin-bottom: 0;
 }
 
 .dark .card-number-tag {
@@ -1010,6 +1091,37 @@ a:hover {
   background-color: var(--bg-card);
 }
 
+.myth-stat-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.myth-stat-figure {
+  font-family: var(--font-family-display);
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-secondary);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.dark .myth-stat-figure {
+  color: var(--color-secondary-light);
+}
+
+.myth-stat-caption {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-align: right;
+}
+
 .myth-label {
   font-size: 0.74rem;
   font-weight: 600;
@@ -1019,7 +1131,38 @@ a:hover {
   display: block;
 }
 
-.dark .myth-label {
+.dark .myth-stat-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.myth-stat-figure {
+  font-family: var(--font-family-display);
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-secondary);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.dark .myth-stat-figure {
+  color: var(--color-secondary-light);
+}
+
+.myth-stat-caption {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-align: right;
+}
+
+.myth-label {
   color: #f08a91;
 }
 

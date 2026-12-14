@@ -199,37 +199,49 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
     <div class="myth-grid" role="region" aria-label="Mythes et Réalités de la Douleur">
       <button type="button" class="myth-card" aria-expanded="false" data-open-label="Voir les preuves →" data-close-label="Revenir à la croyance">
+        <span class="myth-stat-header" aria-hidden="true">
+          <span class="myth-stat-figure">35 %</span>
+          <span class="myth-stat-caption">hernies sans douleur (&gt; 40 ans)</span>
+        </span>
         <span class="myth-front">
           <span class="myth-label">Croyance fréquente</span>
-          <span class="myth-title">« J'ai une hernie discale sur mon IRM, donc ma colonne est abîmée. »</span>
+          <span class="myth-title">« J'ai une hernie sur mon IRM, donc ma colonne est abîmée. »</span>
         </span>
         <span class="reality-content">
           <span class="reality-label">Données cliniques</span>
-          <strong>35 % des personnes de plus de 40 ans présentent des hernies discales sans douleur</strong> (Brinjikji W. et al., 2015). L'image reflète des changements normaux liés à l'âge, comparables aux rides de la peau.
+          <strong>35 % des adultes de plus de 40 ans ont des hernies sans douleur</strong> (Brinjikji W. et al., 2015). Ce sont des changements liés à l'âge, comme les cheveux blancs.
         </span>
         <span class="myth-action-hint">Voir les preuves &rarr;</span>
       </button>
 
       <button type="button" class="myth-card" aria-expanded="false" data-open-label="Voir les preuves →" data-close-label="Revenir à la croyance">
+        <span class="myth-stat-header" aria-hidden="true">
+          <span class="myth-stat-figure">0</span>
+          <span class="myth-stat-caption">posture idéale unique</span>
+        </span>
         <span class="myth-front">
           <span class="myth-label">Croyance fréquente</span>
-          <span class="myth-title">« Je dois garder une posture droite parfaite pour éviter le mal de dos. »</span>
+          <span class="myth-title">« Je dois garder le dos droit toute la journée pour éviter la douleur. »</span>
         </span>
         <span class="reality-content">
           <span class="reality-label">Données cliniques</span>
-          <strong>Aucune posture unique parfaite n'existe.</strong> Les revues scientifiques écartent un lien causal direct entre posture statique et douleur. Varier régulièrement reste la règle : votre meilleure posture est la suivante.
+          <strong>Aucune posture idéale unique n'existe.</strong> Les études écartent un lien direct entre posture statique et lombalgie. Varier régulièrement protège le dos.
         </span>
         <span class="myth-action-hint">Voir les preuves &rarr;</span>
       </button>
 
       <button type="button" class="myth-card" aria-expanded="false" data-open-label="Voir les preuves →" data-close-label="Revenir à la croyance">
+        <span class="myth-stat-header" aria-hidden="true">
+          <span class="myth-stat-figure">3 m+</span>
+          <span class="myth-stat-caption">alarme nerveuse sensibilisée</span>
+        </span>
         <span class="myth-front">
           <span class="myth-label">Croyance fréquente</span>
-          <span class="myth-title">« Si un mouvement fait mal, cela veut dire que j'endommage mes tissus. »</span>
+          <span class="myth-title">« Si un mouvement fait mal, c'est que j'abîme mes tissus. »</span>
         </span>
         <span class="reality-content">
           <span class="reality-label">Données cliniques</span>
-          <strong>La douleur persistante agit comme une alarme hypersensible.</strong> Elle se déclenche bien avant toute lésion réelle. Le mouvement progressif rééduque le système nerveux à ajuster ce seuil.
+          <strong>La douleur persistante agit comme une alarme hypersensible.</strong> Elle sonne bien avant toute lésion réelle. Le mouvement progressif recalibre ce seuil.
         </span>
         <span class="myth-action-hint">Voir les preuves &rarr;</span>
       </button>
@@ -322,109 +334,171 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
-  <!-- Common Conditions / Split Visual Header + Editorial 2-Column Index -->
+  <!-- Common Conditions / Visual 2-Column Index -->
   <section class="home-section" aria-labelledby="conditions-heading">
-    <div class="conditions-header-split">
+    <div class="section-header">
       <div>
-        <h2 id="conditions-heading" class="section-title">
+        <h2 id="conditions-heading" class="section-title" style="margin-bottom: 6px;">
           Quelle gêne ou douleur vous limite aujourd'hui ?
         </h2>
-        <p class="section-lead" style="margin-bottom: 18px;">
-          Ressentir une douleur correspond rarement à une lésion irréversible. Repérez votre situation et consultez les données cliniques actuelles pour reprendre votre rythme.
+        <p class="section-lead">
+          Repérez votre situation et consultez les données cliniques actuelles pour reprendre votre rythme.
         </p>
-        <a href="/fr/guide-adaptation" class="editorial-link">
-          Démarrer avec le calculateur d'activité graduée &rarr;
-        </a>
       </div>
-      <div class="editorial-photo-frame">
-        <img
-          src={`${import.meta.env.BASE_URL}images/graded_activity.webp`}
-          alt="Marche active en plein air dans le cadre d'une reprise progressive de l'exercice"
-          class="editorial-photo-img"
-          width="640"
-          height="400"
-          loading="lazy"
-        />
-      </div>
+      <a href="/fr/guide-adaptation" class="btn-link">
+        Calculateur d'activité &rarr;
+      </a>
     </div>
 
     <div class="conditions-grid">
       <article class="condition-row">
-        <div>
-          <span class="condition-tag">Colonne lombaire</span>
-          <h3 class="condition-title">Lombalgie et blocage du bas du dos</h3>
-          <p class="condition-desc">
-            Raideur matinale, élancements en vous penchant ou sensation de blocage. La colonne lombaire est une structure solide conçue pour supporter des charges et bouger.
-          </p>
-        </div>
-        <a href="/fr/guide-adaptation" class="editorial-link">
-          Explorer le repère éducatif de mouvement &rarr;
+        <a href="/fr/guide-adaptation" class="condition-media" tabindex="-1" aria-hidden="true">
+          <img
+            src={`${import.meta.env.BASE_URL}images/graded_activity.webp`}
+            alt="Marche active en plein air dans le cadre d'une reprise progressive"
+            class="condition-media-img"
+            width="320"
+            height="240"
+            loading="lazy"
+          />
         </a>
+        <div class="condition-body">
+          <div>
+            <span class="condition-tag">Colonne lombaire</span>
+            <h3 class="condition-title">Lombalgie et blocage du dos</h3>
+            <p class="condition-desc">
+              Raideur matinale ou élancements en vous penchant. La colonne est conçue pour porter et bouger.
+            </p>
+          </div>
+          <a href="/fr/guide-adaptation" class="editorial-link">
+            Explorer le guide actif &rarr;
+          </a>
+        </div>
       </article>
 
       <article class="condition-row">
-        <div>
-          <span class="condition-tag">Chaîne nerveuse</span>
-          <h3 class="condition-title">Sciatique et douleur irradiant dans la jambe</h3>
-          <p class="condition-desc">
-            Brûlures, fourmillements ou décharges descendant du fessier vers la jambe et le pied. Ce que montrent les études sur l'évolution naturelle du nerf sciatique et la reprise du mouvement.
-          </p>
-        </div>
-        <a href="/fr/demystifier-la-douleur/sciatique-douleur-irradiee-pronostic" class="editorial-link">
-          Lire les preuves sur la sciatique &rarr;
+        <a href="/fr/demystifier-la-douleur/sciatique-douleur-irradiee-pronostic" class="condition-media" tabindex="-1" aria-hidden="true">
+          <img
+            src={`${import.meta.env.BASE_URL}images/sciatica_nerve_mobility.webp`}
+            alt="Exercice doux de mobilité du nerf sciatique à la lumière naturelle"
+            class="condition-media-img"
+            width="320"
+            height="240"
+            loading="lazy"
+          />
         </a>
+        <div class="condition-body">
+          <div>
+            <span class="condition-tag">Chaîne nerveuse</span>
+            <h3 class="condition-title">Sciatique et douleur irradiée</h3>
+            <p class="condition-desc">
+              Brûlures ou fourmillements vers la jambe et le pied. Évolution naturelle du nerf et reprise douce.
+            </p>
+          </div>
+          <a href="/fr/demystifier-la-douleur/sciatique-douleur-irradiee-pronostic" class="editorial-link">
+            Lire sur la sciatique &rarr;
+          </a>
+        </div>
       </article>
 
       <article class="condition-row">
-        <div>
-          <span class="condition-tag">Imagerie médicale</span>
-          <h3 class="condition-title">Hernies discales et résultats d'IRM</h3>
-          <p class="condition-desc">
-            Si l'on vous a parlé d'usure ou de protrusion et que vous craignez de porter des charges, la recherche montre que l'imagerie ne représente qu'une partie limitée du diagnostic.
-          </p>
-        </div>
-        <a href="/fr/demystifier-la-douleur/irm-age-pas-douleur" class="editorial-link">
-          Lire les preuves sur les hernies &rarr;
+        <a href="/fr/demystifier-la-douleur/irm-age-pas-douleur" class="condition-media" tabindex="-1" aria-hidden="true">
+          <img
+            src={`${import.meta.env.BASE_URL}images/mri_spine_health.webp`}
+            alt="Imagerie IRM lombaire interprétée avec nuance clinique"
+            class="condition-media-img"
+            width="320"
+            height="240"
+            loading="lazy"
+          />
         </a>
+        <div class="condition-body">
+          <div>
+            <span class="condition-tag">Imagerie médicale</span>
+            <h3 class="condition-title">Hernies discales et IRM</h3>
+            <p class="condition-desc">
+              Pourquoi les protrusions et l'usure discale apparaissent souvent chez des adultes sans douleur.
+            </p>
+          </div>
+          <a href="/fr/demystifier-la-douleur/irm-age-pas-douleur" class="editorial-link">
+            Lire sur les hernies &rarr;
+          </a>
+        </div>
       </article>
 
       <article class="condition-row">
-        <div>
-          <span class="condition-tag">Région cervicale</span>
-          <h3 class="condition-title">Douleur cervicale et tension aux épaules</h3>
-          <p class="condition-desc">
-            Trapèzes tendus, raideur à la rotation du cou et céphalées de tension liées aux longues heures de bureau et à la charge de stress.
-          </p>
-        </div>
-        <a href="/fr/demystifier-la-douleur/equilibre-statues-stabilite-dynamique" class="editorial-link">
-          Voir les clés de mobilité cervicale &rarr;
+        <a href="/fr/demystifier-la-douleur/equilibre-statues-stabilite-dynamique" class="condition-media" tabindex="-1" aria-hidden="true">
+          <img
+            src={`${import.meta.env.BASE_URL}images/dynamic_stability_posture.webp`}
+            alt="Stabilité dynamique et variabilité de la posture cervicale"
+            class="condition-media-img"
+            width="320"
+            height="240"
+            loading="lazy"
+          />
         </a>
+        <div class="condition-body">
+          <div>
+            <span class="condition-tag">Région cervicale</span>
+            <h3 class="condition-title">Douleur cervicale et épaules</h3>
+            <p class="condition-desc">
+              Trapèzes tendus et raideur du cou après de longues heures devant un écran et du stress.
+            </p>
+          </div>
+          <a href="/fr/demystifier-la-douleur/equilibre-statues-stabilite-dynamique" class="editorial-link">
+            Clés de mobilité cervicale &rarr;
+          </a>
+        </div>
       </article>
 
       <article class="condition-row">
-        <div>
-          <span class="condition-tag">Système d'alarme et PNI</span>
-          <h3 class="condition-title">Douleur persistante, sommeil et sensibilisation</h3>
-          <p class="condition-desc">
-            Gênes prolongées au-delà de 3 mois malgré le repos ou les antalgiques. Comment interagissent la sensibilisation nerveuse, la qualité du sommeil et le rythme de vie.
-          </p>
-        </div>
-        <a href="/fr/demystifier-la-douleur/pni-sommeil-douleur-persistante" class="editorial-link">
-          Lire sur sommeil, PNI et douleur &rarr;
+        <a href="/fr/demystifier-la-douleur/pni-sommeil-douleur-persistante" class="condition-media" tabindex="-1" aria-hidden="true">
+          <img
+            src={`${import.meta.env.BASE_URL}images/pni_sleep_pain.webp`}
+            alt="Sommeil réparateur et rythme circadien face à la douleur"
+            class="condition-media-img"
+            width="320"
+            height="240"
+            loading="lazy"
+          />
         </a>
+        <div class="condition-body">
+          <div>
+            <span class="condition-tag">Système d'alarme &amp; PNI</span>
+            <h3 class="condition-title">Douleur persistante et sommeil</h3>
+            <p class="condition-desc">
+              Comment sensibilisation nerveuse, sommeil fragmenté et hygiène de vie s'influencent.
+            </p>
+          </div>
+          <a href="/fr/demystifier-la-douleur/pni-sommeil-douleur-persistante" class="editorial-link">
+            Lire sur sommeil et PNI &rarr;
+          </a>
+        </div>
       </article>
 
       <article class="condition-row">
-        <div>
-          <span class="condition-tag">Tissus et tendons</span>
-          <h3 class="condition-title">Tendinopathies, épaule et fasciite plantaire</h3>
-          <p class="condition-desc">
-            Douleur vive en levant le bras (coiffe des rotateurs), raideur du tendon d'Achille ou douleur au talon au réveil. Les tendons s'adaptent grâce à une mise en charge progressive.
-          </p>
-        </div>
-        <a href="/fr/demystifier-la-douleur/tendinopathies-fasciite-plantaire-charge-progressive" class="editorial-link">
-          Lire le guide sur la charge tendineuse &rarr;
+        <a href="/fr/demystifier-la-douleur/tendinopathies-fasciite-plantaire-charge-progressive" class="condition-media" tabindex="-1" aria-hidden="true">
+          <img
+            src={`${import.meta.env.BASE_URL}images/tendon_progressive_loading.webp`}
+            alt="Renforcement tendineux progressif sur marche en bois"
+            class="condition-media-img"
+            width="320"
+            height="240"
+            loading="lazy"
+          />
         </a>
+        <div class="condition-body">
+          <div>
+            <span class="condition-tag">Tissus et tendons</span>
+            <h3 class="condition-title">Tendinopathies et fasciite</h3>
+            <p class="condition-desc">
+              Douleur au talon, tendon d'Achille ou épaule. Les tendons se renforcent par charge progressive.
+            </p>
+          </div>
+          <a href="/fr/demystifier-la-douleur/tendinopathies-fasciite-plantaire-charge-progressive" class="editorial-link">
+            Guide de charge tendineuse &rarr;
+          </a>
+        </div>
       </article>
     </div>
   </section>
@@ -438,7 +512,7 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
             Les 4 piliers de la physiothérapie intégrative et de la PNI
           </h2>
           <p class="section-lead" style="margin-bottom: 24px;">
-            Traiter uniquement le point douloureux conduit fréquemment à des rechutes. La <strong>Santé Intégrative</strong> et la <strong>Psychoneuroimmunologie Clinique (PNI)</strong> analysent l'ensemble : vos mouvements, la réactivité de votre système nerveux, votre sommeil et les facteurs quotidiens qui entretiennent l'alarme.
+            La <strong>Santé Intégrative</strong> et la <strong>Psychoneuroimmunologie Clinique (PNI)</strong> analysent la vue d'ensemble : mouvement, système nerveux, sommeil et habitudes quotidiennes.
           </p>
           <a href="/fr/a-propos" class="editorial-link">
             Découvrir mon parcours et ma formation &rarr;
@@ -457,42 +531,62 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
 
         <div class="pillars-grid">
           <article class="pillar-card">
-            <span class="card-number-tag">01 · Thérapie Manuelle</span>
-            <h3 style="font-size: 1.18rem; margin-bottom: 10px;">
+            <div class="pillar-card-head">
+              <span class="card-number-tag">01 · Thérapie Manuelle</span>
+              <span class="pillar-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+              </span>
+            </div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">
               Le rôle de la thérapie manuelle
             </h3>
-            <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Les techniques manuelles ciblées aident à moduler la douleur aiguë et à lever les raideurs articulaires ou musculaires à court terme. Elles ouvrent une fenêtre de soulagement utile pour reprendre le mouvement avec assurance.
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.58; margin: 0;">
+              Modère la douleur aiguë et les raideurs à court terme pour rouvrir une fenêtre confortable vers le mouvement.
             </p>
           </article>
 
           <article class="pillar-card">
-            <span class="card-number-tag">02 · Exercice & Pilates</span>
-            <h3 style="font-size: 1.18rem; margin-bottom: 10px;">
+            <div class="pillar-card-head">
+              <span class="card-number-tag">02 · Exercice &amp; Pilates</span>
+              <span class="pillar-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </span>
+            </div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">
               Exercice thérapeutique et Pilates
             </h3>
-            <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Le mouvement dosé avec précision possède le meilleur niveau de preuve clinique. Une progression adaptée renforce la colonne, affine le contrôle moteur et redonne confiance dans la capacité physique du corps.
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.58; margin: 0;">
+              L'approche au meilleur niveau de preuve pour reconstruire force, contrôle moteur et confiance corporelle.
             </p>
           </article>
 
           <article class="pillar-card">
-            <span class="card-number-tag">03 · Mode de Vie & PNI</span>
-            <h3 style="font-size: 1.18rem; margin-bottom: 10px;">
-              Psychoneuroimmunologie Clinique (PNI)
+            <div class="pillar-card-head">
+              <span class="card-number-tag">03 · Mode de Vie &amp; PNI</span>
+              <span class="pillar-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+              </span>
+            </div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">
+              PNI Clinique
             </h3>
-            <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              La douleur interagit en continu avec l'ensemble de la biologie. Un sommeil fragmenté, un stress prolongé ou une inflammation silencieuse abaissent le seuil de tolérance. La PNI explique comment agir sur ces leviers au quotidien.
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.58; margin: 0;">
+              Sommeil, stress chronique et inflammation de bas grade influencent directement le seuil de douleur quotidien.
             </p>
           </article>
 
           <article class="pillar-card">
-            <span class="card-number-tag">04 · Neurosciences</span>
-            <h3 style="font-size: 1.18rem; margin-bottom: 10px;">
+            <div class="pillar-card-head">
+              <span class="card-number-tag">04 · Neurosciences</span>
+              <span class="pillar-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/></svg>
+              </span>
+            </div>
+            <h3 style="font-size: 1.15rem; margin-bottom: 8px;">
               Éducation en sciences de la douleur
             </h3>
-            <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.62; margin: 0;">
-              Comprendre ce qui se passe dans les tissus modifie concrètement la perception des symptômes. Déconstruire les idées reçues autour de l'IRM aide le cerveau à réduire les signaux d'alerte excessifs.
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.58; margin: 0;">
+              Comprendre le fonctionnement des tissus réduit la peur et aide le cerveau à calmer les fausses alertes.
             </p>
           </article>
         </div>
