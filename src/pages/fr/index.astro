@@ -9,8 +9,7 @@ const t = useTranslations(lang);
 const allArticles = await getCollection('blog');
 const frArticles = allArticles
   .filter(item => item.id.startsWith('fr/'))
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 3);
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const schema = {
   "@context": "https://schema.org",
@@ -424,12 +423,41 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
         </h2>
         <p class="section-lead">Synthèses d'études PubMed traduites en repères pratiques.</p>
       </div>
-      <a href="/fr/demystifier-la-douleur" class="btn-link">
-        {t('viewAll')} &rarr;
-      </a>
+      <div class="section-header-actions">
+        <div class="carousel-controls" role="group" aria-label="Parcourir les articles">
+          <button
+            type="button"
+            id="articles-prev"
+            class="carousel-btn"
+            aria-label="Articles précédents"
+            aria-controls="articles-carousel"
+            disabled
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5"></path>
+              <path d="m12 19-7-7 7-7"></path>
+            </svg>
+          </button>
+          <button
+            type="button"
+            id="articles-next"
+            class="carousel-btn"
+            aria-label="Articles suivants"
+            aria-controls="articles-carousel"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </button>
+        </div>
+        <a href="/fr/demystifier-la-douleur" class="btn-link">
+          {t('viewAll')} &rarr;
+        </a>
+      </div>
     </div>
 
-    <div class="articles-grid">
+    <div id="articles-carousel" class="articles-carousel-track" tabindex="0" aria-label="Derniers articles publiés">
       {frArticles.map((article) => {
         const cleanSlug = article.id.replace(/^fr\//, '');
         const articleUrl = `/fr/demystifier-la-douleur/${cleanSlug}`;
@@ -601,6 +629,32 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           }
         });
       });
+
+      const track = document.getElementById('articles-carousel');
+      const prevBtn = document.getElementById('articles-prev');
+      const nextBtn = document.getElementById('articles-next');
+
+      if (track && prevBtn && nextBtn) {
+        const updateButtons = () => {
+          const maxScroll = track.scrollWidth - track.clientWidth;
+          prevBtn.disabled = track.scrollLeft <= 4;
+          nextBtn.disabled = track.scrollLeft >= maxScroll - 4;
+        };
+
+        const scrollStep = (dir) => {
+          const firstCard = track.querySelector('.article-card');
+          const gap = parseFloat(window.getComputedStyle(track).columnGap || window.getComputedStyle(track).gap) || 24;
+          const step = firstCard ? firstCard.getBoundingClientRect().width + gap : track.clientWidth * 0.8;
+          const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          track.scrollBy({ left: dir * step, behavior: reduced ? 'auto' : 'smooth' });
+        };
+
+        prevBtn.addEventListener('click', () => scrollStep(-1));
+        nextBtn.addEventListener('click', () => scrollStep(1));
+        track.addEventListener('scroll', updateButtons, { passive: true });
+        window.addEventListener('resize', updateButtons, { passive: true });
+        updateButtons();
+      }
 
       const nlForm = document.getElementById('newsletter-form-fr');
       if (nlForm) {
