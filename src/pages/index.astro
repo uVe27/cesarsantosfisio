@@ -186,6 +186,142 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
     </div>
   </section>
 
+  <!-- Interactive Myth Buster Section (Semantic Buttons) -->
+  <section class="home-section" aria-labelledby="myths-heading">
+    <div class="section-intro">
+      <h2 id="myths-heading" class="section-title">
+        Creencias frecuentes frente a la evidencia clínica
+      </h2>
+      <p class="section-lead">
+        Pulsa cualquier tarjeta para contrastar afirmaciones habituales sobre el dolor de espalda con lo que demuestran los estudios médicos.
+      </p>
+    </div>
+
+    <div class="myth-grid" role="region" aria-label="Mitos y Realidades del Dolor">
+      <button type="button" class="myth-card" aria-expanded="false" data-open-label="Ver evidencia →" data-close-label="Volver a la creencia">
+        <span class="myth-front">
+          <span class="myth-label">Creencia común</span>
+          <span class="myth-title">“Tengo una hernia discal en mi resonancia, así que mi columna está dañada.”</span>
+        </span>
+        <span class="reality-content">
+          <span class="reality-label">Evidencia clínica</span>
+          <strong>El 35 % de las personas mayores de 40 años tienen hernias discales sin sentir dolor</strong> (Brinjikji W. et al., 2015). La imagen refleja cambios normales de la edad, igual que las canas o las arrugas.
+        </span>
+        <span class="myth-action-hint">Ver evidencia &rarr;</span>
+      </button>
+
+      <button type="button" class="myth-card" aria-expanded="false" data-open-label="Ver evidencia →" data-close-label="Volver a la creencia">
+        <span class="myth-front">
+          <span class="myth-label">Creencia común</span>
+          <span class="myth-title">“Necesito mantener una postura recta y perfecta para evitar el dolor de espalda.”</span>
+        </span>
+        <span class="reality-content">
+          <span class="reality-label">Evidencia clínica</span>
+          <strong>No existe una postura única ni perfecta.</strong> Las revisiones clínicas descartan una relación causal directa entre posturas estáticas y dolor. Tu mejor postura es la siguiente que adoptes.
+        </span>
+        <span class="myth-action-hint">Ver evidencia &rarr;</span>
+      </button>
+
+      <button type="button" class="myth-card" aria-expanded="false" data-open-label="Ver evidencia →" data-close-label="Volver a la creencia">
+        <span class="myth-front">
+          <span class="myth-label">Creencia común</span>
+          <span class="myth-title">“Si una actividad física molesta, significa que estoy rompiendo los tejidos.”</span>
+        </span>
+        <span class="reality-content">
+          <span class="reality-label">Evidencia clínica</span>
+          <strong>El dolor persistente actúa como una alarma hipersensible.</strong> Avisa mucho antes de que exista daño estructural. El movimiento graduado reentrena al sistema nervioso para ajustar ese umbral.
+        </span>
+        <span class="myth-action-hint">Ver evidencia &rarr;</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Latest Articles Section -->
+  <section class="home-section" style="padding-top: 20px;" aria-labelledby="articles-heading">
+    <div class="section-header">
+      <div>
+        <h2 id="articles-heading" class="section-title" style="margin-bottom: 6px;">
+          {t('latestPosts')}
+        </h2>
+        <p class="section-lead">Artículos con referencias primarias de PubMed traducidos a la práctica diaria.</p>
+      </div>
+      <a href={getLocalizedPath('/desmitificando-el-dolor', lang)} class="btn-link">
+        {t('viewAll')} &rarr;
+      </a>
+    </div>
+
+    <div class="articles-carousel-shell">
+      <button
+        type="button"
+        id="articles-prev"
+        class="carousel-btn carousel-btn-prev"
+        aria-label="Ver artículos anteriores"
+        aria-controls="articles-carousel"
+        disabled
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+      </button>
+
+      <div id="articles-carousel" class="articles-carousel-track" tabindex="0" aria-label="Últimos artículos publicados">
+      {esArticles.map((article) => {
+        const cleanSlug = article.id.replace(/^es\//, '');
+        const articleUrl = getLocalizedPath(`/desmitificando-el-dolor/${cleanSlug}`, lang);
+        return (
+          <article class="article-card">
+            {article.data.image && (
+              <a href={articleUrl} class="article-card-media" tabindex="-1" aria-hidden="true">
+                <img
+                  src={article.data.image}
+                  alt={article.data.title}
+                  class="article-card-img"
+                  width="480"
+                  height="300"
+                  loading="lazy"
+                />
+              </a>
+            )}
+            <div class="article-card-body">
+              <span class="article-category">
+                {article.data.category}
+              </span>
+              <h3 class="article-title">
+                <a href={articleUrl}>
+                  {article.data.title}
+                </a>
+              </h3>
+              <p class="article-description">
+                {article.data.description}
+              </p>
+              <div class="article-footer">
+                <time datetime={article.data.pubDate.toISOString()}>
+                  {new Date(article.data.pubDate).toLocaleDateString('es-ES', { dateStyle: 'medium' })}
+                </time>
+                {article.data.doi && <span class="doi-badge">DOI: {article.data.doi.split('/')[1] || article.data.doi}</span>}
+              </div>
+            </div>
+          </article>
+        );
+      })}
+      </div>
+
+      <button
+        type="button"
+        id="articles-next"
+        class="carousel-btn carousel-btn-next"
+        aria-label="Ver más artículos"
+        aria-controls="articles-carousel"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </button>
+    </div>
+  </section>
+
   <!-- Common Conditions / Split Visual Header + Editorial 2-Column Index -->
   <section class="home-section" aria-labelledby="conditions-heading">
     <div class="conditions-header-split">
@@ -361,142 +497,6 @@ const schemaJson = JSON.stringify([schema, faqSchema]);
           </article>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Interactive Myth Buster Section (Semantic Buttons) -->
-  <section class="home-section" aria-labelledby="myths-heading">
-    <div class="section-intro">
-      <h2 id="myths-heading" class="section-title">
-        Creencias frecuentes frente a la evidencia clínica
-      </h2>
-      <p class="section-lead">
-        Pulsa cualquier tarjeta para contrastar afirmaciones habituales sobre el dolor de espalda con lo que demuestran los estudios médicos.
-      </p>
-    </div>
-
-    <div class="myth-grid" role="region" aria-label="Mitos y Realidades del Dolor">
-      <button type="button" class="myth-card" aria-expanded="false" data-open-label="Ver evidencia →" data-close-label="Volver a la creencia">
-        <span class="myth-front">
-          <span class="myth-label">Creencia común</span>
-          <span class="myth-title">“Tengo una hernia discal en mi resonancia, así que mi columna está dañada.”</span>
-        </span>
-        <span class="reality-content">
-          <span class="reality-label">Evidencia clínica</span>
-          <strong>El 35 % de las personas mayores de 40 años tienen hernias discales sin sentir dolor</strong> (Brinjikji W. et al., 2015). La imagen refleja cambios normales de la edad, igual que las canas o las arrugas.
-        </span>
-        <span class="myth-action-hint">Ver evidencia &rarr;</span>
-      </button>
-
-      <button type="button" class="myth-card" aria-expanded="false" data-open-label="Ver evidencia →" data-close-label="Volver a la creencia">
-        <span class="myth-front">
-          <span class="myth-label">Creencia común</span>
-          <span class="myth-title">“Necesito mantener una postura recta y perfecta para evitar el dolor de espalda.”</span>
-        </span>
-        <span class="reality-content">
-          <span class="reality-label">Evidencia clínica</span>
-          <strong>No existe una postura única ni perfecta.</strong> Las revisiones clínicas descartan una relación causal directa entre posturas estáticas y dolor. Tu mejor postura es la siguiente que adoptes.
-        </span>
-        <span class="myth-action-hint">Ver evidencia &rarr;</span>
-      </button>
-
-      <button type="button" class="myth-card" aria-expanded="false" data-open-label="Ver evidencia →" data-close-label="Volver a la creencia">
-        <span class="myth-front">
-          <span class="myth-label">Creencia común</span>
-          <span class="myth-title">“Si una actividad física molesta, significa que estoy rompiendo los tejidos.”</span>
-        </span>
-        <span class="reality-content">
-          <span class="reality-label">Evidencia clínica</span>
-          <strong>El dolor persistente actúa como una alarma hipersensible.</strong> Avisa mucho antes de que exista daño estructural. El movimiento graduado reentrena al sistema nervioso para ajustar ese umbral.
-        </span>
-        <span class="myth-action-hint">Ver evidencia &rarr;</span>
-      </button>
-    </div>
-  </section>
-
-  <!-- Latest Articles Section -->
-  <section class="home-section" style="padding-top: 20px;" aria-labelledby="articles-heading">
-    <div class="section-header">
-      <div>
-        <h2 id="articles-heading" class="section-title" style="margin-bottom: 6px;">
-          {t('latestPosts')}
-        </h2>
-        <p class="section-lead">Artículos con referencias primarias de PubMed traducidos a la práctica diaria.</p>
-      </div>
-      <a href={getLocalizedPath('/desmitificando-el-dolor', lang)} class="btn-link">
-        {t('viewAll')} &rarr;
-      </a>
-    </div>
-
-    <div class="articles-carousel-shell">
-      <button
-        type="button"
-        id="articles-prev"
-        class="carousel-btn carousel-btn-prev"
-        aria-label="Ver artículos anteriores"
-        aria-controls="articles-carousel"
-        disabled
-      >
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M19 12H5"></path>
-          <path d="m12 19-7-7 7-7"></path>
-        </svg>
-      </button>
-
-      <div id="articles-carousel" class="articles-carousel-track" tabindex="0" aria-label="Últimos artículos publicados">
-      {esArticles.map((article) => {
-        const cleanSlug = article.id.replace(/^es\//, '');
-        const articleUrl = getLocalizedPath(`/desmitificando-el-dolor/${cleanSlug}`, lang);
-        return (
-          <article class="article-card">
-            {article.data.image && (
-              <a href={articleUrl} class="article-card-media" tabindex="-1" aria-hidden="true">
-                <img
-                  src={article.data.image}
-                  alt={article.data.title}
-                  class="article-card-img"
-                  width="480"
-                  height="300"
-                  loading="lazy"
-                />
-              </a>
-            )}
-            <div class="article-card-body">
-              <span class="article-category">
-                {article.data.category}
-              </span>
-              <h3 class="article-title">
-                <a href={articleUrl}>
-                  {article.data.title}
-                </a>
-              </h3>
-              <p class="article-description">
-                {article.data.description}
-              </p>
-              <div class="article-footer">
-                <time datetime={article.data.pubDate.toISOString()}>
-                  {new Date(article.data.pubDate).toLocaleDateString('es-ES', { dateStyle: 'medium' })}
-                </time>
-                {article.data.doi && <span class="doi-badge">DOI: {article.data.doi.split('/')[1] || article.data.doi}</span>}
-              </div>
-            </div>
-          </article>
-        );
-      })}
-      </div>
-
-      <button
-        type="button"
-        id="articles-next"
-        class="carousel-btn carousel-btn-next"
-        aria-label="Ver más artículos"
-        aria-controls="articles-carousel"
-      >
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M5 12h14"></path>
-          <path d="m12 5 7 7-7 7"></path>
-        </svg>
-      </button>
     </div>
   </section>
 
