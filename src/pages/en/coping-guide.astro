@@ -4,13 +4,24 @@ import { useTranslations } from '../../utils/i18n';
 
 const lang = 'en';
 const t = useTranslations(lang);
+
+const guideSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Active Coping & Pacing Guide | Cesar Santos",
+  "url": "https://cesarsantos.me/en/coping-guide",
+  "inLanguage": "en-US",
+  "medicalSpecialty": "Physiotherapy",
+  "description": "Interactive graded activity pacing calculator and pain self-management tools grounded in physiotherapy clinical evidence."
+});
 ---
 
 <Layout 
-  title="Active Coping Guide | Health Tools" 
-  description="Practical and interactive self-management tools for pain and gradual exercise to regain your autonomy, based on scientific evidence." 
+  title="Active Coping & Pacing Guide | Cesar Santos" 
+  description="Interactive graded activity pacing calculator and evidence-based self-management tools to overcome persistent back pain and rebuild daily movement." 
   lang={lang} 
   canonicalPath="/en/coping-guide"
+  schemaJson={guideSchema}
 >
   <div class="article-detail" style="max-width: 900px;">
     <span class="hero-subtitle">{t('nav.guide')}</span>
@@ -27,7 +38,7 @@ const t = useTranslations(lang);
       <!-- Section 1: Graded Activity Calculator -->
       <section class="contact-card" aria-labelledby="graded-heading" style="padding: 30px;">
         <div class="card-image-wrapper" style="height: 220px;">
-          <img src={`${import.meta.env.BASE_URL}images/graded_activity.webp`} alt="Person engaged in outdoors graded activity and walking exercise" class="card-image" />
+          <img src={`${import.meta.env.BASE_URL}images/graded_activity.webp`} alt="Person engaged in outdoors graded activity and walking exercise" class="card-image" width="840" height="440" />
         </div>
         <div style="margin-bottom: 15px;">
           <span class="card-number-tag">Phase 01 · Graded Activity</span>
@@ -70,7 +81,7 @@ const t = useTranslations(lang);
       <!-- Section 2: Pacing Guide -->
       <section class="contact-card" aria-labelledby="pacing-heading" style="padding: 30px;">
         <div class="card-image-wrapper" style="height: 220px;">
-          <img src={`${import.meta.env.BASE_URL}images/pacing_activity.webp`} alt="Person pacing activity and taking balanced restful breaks" class="card-image" />
+          <img src={`${import.meta.env.BASE_URL}images/pacing_activity.webp`} alt="Person pacing activity and taking balanced restful breaks" class="card-image" width="840" height="440" loading="lazy" />
         </div>
         <div style="margin-bottom: 15px;">
           <span class="card-number-tag">Phase 02 · Activity Pacing</span>
@@ -105,7 +116,7 @@ const t = useTranslations(lang);
       <!-- Section 3: Prefrontal Brake (PNE & Relaxation) -->
       <section class="contact-card" aria-labelledby="brake-heading" style="padding: 30px;">
         <div class="card-image-wrapper" style="height: 220px;">
-          <img src={`${import.meta.env.BASE_URL}images/prefrontal_relaxation.webp`} alt="Person practicing diaphragmatic breathing for vagal pain modulation" class="card-image" />
+          <img src={`${import.meta.env.BASE_URL}images/prefrontal_relaxation.webp`} alt="Person practicing diaphragmatic breathing for vagal pain modulation" class="card-image" width="840" height="440" loading="lazy" />
         </div>
         <div style="margin-bottom: 15px;">
           <span class="card-number-tag">Phase 03 · Neurobiology</span>

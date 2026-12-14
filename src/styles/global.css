@@ -385,6 +385,17 @@ a:hover {
   align-items: center;
 }
 
+.social-icon-muted {
+  color: var(--text-muted);
+  opacity: 0.45;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  cursor: default;
+}
+
 /* Theme & Language Picker Buttons */
 .picker-container {
   display: flex;

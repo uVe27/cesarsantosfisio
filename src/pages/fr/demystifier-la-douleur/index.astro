@@ -14,13 +14,23 @@ const frArticles = allArticles
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const categories = Array.from(new Set(frArticles.map(a => a.data.category)));
+
+const collectionSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Démystifier la Douleur & Hernies Discales | Cesar Santos",
+  "url": "https://cesarsantos.me/fr/demystifier-la-douleur",
+  "inLanguage": "fr-FR",
+  "description": "Articles scientifiques sur la lombalgie, les hernies discales, l'IRM et l'exercice thérapeutique gradué."
+});
 ---
 
 <Layout 
-  title="Démystifier la Douleur | Articles de Santé & Évidence" 
-  description="Explications scientifiques claires sur la lombalgie, les hernies discales et la posture pour dissiper les mythes et retrouver votre confiance." 
+  title="Démystifier la Douleur & Hernies Discales | Cesar Santos" 
+  description="Articles scientifiques clairs sur la lombalgie, les hernies discales, l'IRM et l'exercice progressif pour retrouver confiance dans le mouvement." 
   lang={lang} 
   canonicalPath="/fr/demystifier-la-douleur"
+  schemaJson={collectionSchema}
 >
   <div class="article-detail">
     <span class="hero-subtitle">{t('nav.repo')}</span>

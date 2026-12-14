@@ -14,13 +14,23 @@ const enArticles = allArticles
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const categories = Array.from(new Set(enArticles.map(a => a.data.category)));
+
+const collectionSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Demystifying Pain & Herniated Discs | Cesar Santos",
+  "url": "https://cesarsantos.me/en/demystifying-pain",
+  "inLanguage": "en-US",
+  "description": "Evidence-based clinical articles on low back pain, disc herniations, MRI findings, and graded therapeutic exercise."
+});
 ---
 
 <Layout 
-  title="Demystifying Pain | Health Articles & Evidence" 
-  description="Clear scientific explanations about low back pain, disc herniations, and posture to break myths and regain your confidence." 
+  title="Demystifying Pain & Herniated Discs | Cesar Santos" 
+  description="Clear evidence-based clinical articles on low back pain, herniated discs, MRI findings, and graded exercise to regain confidence in movement." 
   lang={lang} 
   canonicalPath="/en/demystifying-pain"
+  schemaJson={collectionSchema}
 >
   <div class="article-detail">
     <span class="hero-subtitle">{t('nav.repo')}</span>

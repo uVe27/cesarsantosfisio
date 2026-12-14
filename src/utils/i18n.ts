@@ -146,7 +146,7 @@ export function getLocalizedPath(path: string, locale: Locale): string {
     : import.meta.env.BASE_URL;
 
   if (cleanPath === '') {
-    return locale === defaultLocale ? `${base}/` : `${base}/${locale}/`;
+    return locale === defaultLocale ? `${base}/` : `${base}/${locale}`;
   }
 
   // Handle nested paths (e.g. desmitificando-el-dolor/equilibrio-estatuas-estabilidad-dinamica)

@@ -4,13 +4,22 @@ import { useTranslations } from '../utils/i18n';
 
 const lang = 'es';
 const t = useTranslations(lang);
+
+const contactSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contacto y Consulta de Fisioterapia | Cesar Santos",
+  "url": "https://cesarsantos.me/contacto",
+  "inLanguage": "es-ES"
+});
 ---
 
 <Layout 
   title="Contacto y Consulta de Fisioterapia | Cesar Santos" 
-  description="Contacta con Cesar Santos para información sobre fisioterapia integrativa, abordaje del dolor persistente, ejercicio terapéutico o colaboraciones profesionales." 
+  description="Contacta con Cesar Santos para orientación clínica sobre fisioterapia integrativa, dolor persistente, ejercicio graduado o colaboraciones docentes." 
   lang={lang} 
   canonicalPath="/contacto"
+  schemaJson={contactSchema}
 >
   <div class="article-detail" style="max-width: 1000px;">
     <span class="hero-subtitle">Contacto Directo y Orientación</span>

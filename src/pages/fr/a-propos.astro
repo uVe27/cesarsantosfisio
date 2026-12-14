@@ -4,13 +4,40 @@ import { useTranslations } from '../../utils/i18n';
 
 const lang = 'fr';
 const t = useTranslations(lang);
+
+const profileSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "name": "À propos | Cesar Santos, Physiothérapeute en Santé Intégrative",
+  "url": "https://cesarsantos.me/fr/a-propos",
+  "inLanguage": "fr-FR",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://cesarsantos.me/fr/a-propos#person",
+    "name": "Cesar Santos",
+    "jobTitle": "Physiothérapeute Spécialiste en Douleur Persistante & Santé Intégrative",
+    "url": "https://cesarsantos.me/fr/a-propos",
+    "image": "https://cesarsantos.me/images/cesar_santos_portrait.webp",
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "École Universitaire de Physiothérapie de l'ONCE · Université Autonome de Madrid (UAM)"
+    },
+    "knowsAbout": [
+      "Physiothérapie Musculosquelettique (OMT)",
+      "Neurosciences de la Douleur",
+      "Psychoneuroimmunologie Clinique (PNI)",
+      "Exercice Thérapeutique & Méthode Pilates"
+    ]
+  }
+});
 ---
 
 <Layout 
-  title="À propos | Cesar Santos · Physiothérapie & Santé Intégrative" 
-  description="Des Troupes de Montagne à la Santé Intégrative. Découvrez mon histoire de réinvention, physiothérapie, Psychoneuroimmunologie (PNI) et résilience." 
+  title="À propos | Cesar Santos · Physiothérapeute & PNI" 
+  description="Parcours de Cesar Santos : physiothérapeute diplômé de l'École Universitaire de l'ONCE (UAM), Master OMT, PNI clinique et exercice thérapeutique." 
   lang={lang} 
   canonicalPath="/fr/a-propos"
+  schemaJson={profileSchema}
 >
   <div class="article-detail" style="max-width: 850px;">
     <span class="hero-subtitle">Parcours, Résilience & Méthodologie Clinique</span>
@@ -28,6 +55,8 @@ const t = useTranslations(lang);
           src="/images/cesar_santos_portrait.webp" 
           alt="Cesar Santos - Physiothérapeute en Santé Intégrative et PNI" 
           class="content-image" 
+          width="420"
+          height="560"
           style="border-radius: 0; width: 100%; max-height: 480px; object-fit: cover; aspect-ratio: 3/4; object-position: top center;"
         />
       </div>
@@ -45,7 +74,7 @@ const t = useTranslations(lang);
           J'ai été formé à l'<strong>Académie Générale Militaire</strong> et me suis spécialisé dans l'Infanterie. J'ai servi comme Lieutenant Chef de Section dans la <strong>Compagnie de Skieurs Escaladeurs</strong> puis, comme Capitaine, j'ai pris la tête de la <strong>Section de Renseignement du Régiment de Chasseurs de Montagne "Galicia" 64</strong>. La planification tactique, la gestion du stress et la force physique et mentale composaient mon quotidien.
         </p>
         <div class="content-image-wrapper" style="margin: 15px 0 0 0;">
-          <img src="/images/aragonese_pyrenees.webp" alt="Sommets des Pyrénées Aragonaises (Monte Perdido et Ordesa)" class="content-image" style="border-radius: 0; max-height: 260px; object-fit: cover; width: 100%;" />
+          <img src="/images/aragonese_pyrenees.webp" alt="Sommets des Pyrénées Aragonaises (Monte Perdido et Ordesa)" class="content-image" width="800" height="320" loading="lazy" style="border-radius: 0; max-height: 260px; object-fit: cover; width: 100%;" />
         </div>
       </div>
 

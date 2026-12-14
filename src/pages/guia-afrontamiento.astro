@@ -5,13 +5,24 @@ import { WHITE_LOGO_BASE64 } from '../utils/logoBase64.js';
 
 const lang = 'es';
 const t = useTranslations(lang);
+
+const guideSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Guía de Afrontamiento Activo y Pacing | Cesar Santos",
+  "url": "https://cesarsantos.me/guia-afrontamiento",
+  "inLanguage": "es-ES",
+  "medicalSpecialty": "Physiotherapy",
+  "description": "Calculadora interactiva de actividad graduada (pacing) para dolor persistente y dolor de espalda basada en evidencia clínica."
+});
 ---
 
 <Layout 
-  title="Guía de Afrontamiento Activo y Autogestión del Dolor | Cesar Santos" 
-  description="Calculadora interactiva de actividad graduada (pacing) para el dolor de espalda y dolor persistente. Diseña tu plan de ejercicio progresivo basado en evidencia científica." 
+  title="Guía de Afrontamiento Activo y Pacing | Cesar Santos" 
+  description="Calculadora interactiva de actividad graduada (pacing) para el dolor de espalda y dolor persistente. Diseña tu plan progresivo basado en evidencia." 
   lang={lang} 
   canonicalPath="/guia-afrontamiento"
+  schemaJson={guideSchema}
 >
   <div class="article-detail" style="max-width: 900px;">
     <span class="hero-subtitle">Herramientas de Autogestión y Fisioterapia Activa</span>
@@ -28,7 +39,7 @@ const t = useTranslations(lang);
       <!-- Section 1: Graded Activity Calculator -->
       <section class="contact-card" aria-labelledby="graded-heading" style="padding: 30px;">
         <div class="card-image-wrapper" style="height: 220px;">
-          <img src={`${import.meta.env.BASE_URL}images/graded_activity.webp`} alt="Persona realizando caminata y ejercicio de actividad graduada al aire libre" class="card-image" />
+          <img src={`${import.meta.env.BASE_URL}images/graded_activity.webp`} alt="Persona realizando caminata y ejercicio de actividad graduada al aire libre" class="card-image" width="840" height="440" />
         </div>
         <div style="margin-bottom: 15px;">
           <span class="card-number-tag">Fase 01 · Actividad Graduada</span>
@@ -89,7 +100,7 @@ const t = useTranslations(lang);
       <!-- Section 2: Pacing Guide -->
       <section class="contact-card" aria-labelledby="pacing-heading" style="padding: 30px;">
         <div class="card-image-wrapper" style="height: 220px;">
-          <img src={`${import.meta.env.BASE_URL}images/pacing_activity.webp`} alt="Persona descansando de forma equilibrada aplicando técnicas de Pacing" class="card-image" />
+          <img src={`${import.meta.env.BASE_URL}images/pacing_activity.webp`} alt="Persona descansando de forma equilibrada aplicando técnicas de Pacing" class="card-image" width="840" height="440" loading="lazy" />
         </div>
         <div style="margin-bottom: 15px;">
           <span class="card-number-tag">Fase 02 · Regulación del Ritmo</span>
@@ -124,7 +135,7 @@ const t = useTranslations(lang);
       <!-- Section 3: Prefrontal Brake (PNE & Relaxation) -->
       <section class="contact-card" aria-labelledby="brake-heading" style="padding: 30px;">
         <div class="card-image-wrapper" style="height: 220px;">
-          <img src={`${import.meta.env.BASE_URL}images/prefrontal_relaxation.webp`} alt="Persona practicando respiración diafragmática para la modulación vaga del dolor" class="card-image" />
+          <img src={`${import.meta.env.BASE_URL}images/prefrontal_relaxation.webp`} alt="Persona practicando respiración diafragmática para la modulación vaga del dolor" class="card-image" width="840" height="440" loading="lazy" />
         </div>
         <div style="margin-bottom: 15px;">
           <span class="card-number-tag">Fase 03 · Neurobiología</span>

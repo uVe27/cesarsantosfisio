@@ -14,13 +14,23 @@ const esArticles = allArticles
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
 const categories = Array.from(new Set(esArticles.map(a => a.data.category)));
+
+const collectionSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Desmitificando el Dolor y Hernias Discales | Cesar Santos",
+  "url": "https://cesarsantos.me/desmitificando-el-dolor",
+  "inLanguage": "es-ES",
+  "description": "Artículos científicos sobre hernias discales, resonancias magnéticas, control prefrontal del dolor y ejercicio graduado."
+});
 ---
 
 <Layout 
-  title="Desmitificando el Dolor y Hernias Discales | Cesar Santos · Fisioterapia" 
-  description="Artículos científicos y divulgación sobre hernias discales, resonancias magnéticas, control prefrontal del dolor y ejercicio graduado para superar el dolor de espalda." 
+  title="Desmitificando el Dolor y Hernias Discales | Cesar Santos" 
+  description="Artículos basados en evidencia sobre hernias discales, resonancias, control prefrontal del dolor y ejercicio terapéutico graduado." 
   lang={lang} 
   canonicalPath="/desmitificando-el-dolor"
+  schemaJson={collectionSchema}
 >
   <div class="article-detail">
     <span class="hero-subtitle">Evidencia Científica y Neurobiología del Dolor</span>

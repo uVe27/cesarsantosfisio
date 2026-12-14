@@ -4,13 +4,22 @@ import { useTranslations } from '../../utils/i18n';
 
 const lang = 'fr';
 const t = useTranslations(lang);
+
+const contactSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact & Orientation Clinique | Cesar Santos",
+  "url": "https://cesarsantos.me/fr/contact",
+  "inLanguage": "fr-FR"
+});
 ---
 
 <Layout 
-  title="Contact & Collaborations" 
-  description="Contactez Cesar Santos pour des conférences, des questions de santé ou des collaborations de communication scientifique." 
+  title="Contact & Orientation Clinique | Cesar Santos" 
+  description="Contactez Cesar Santos pour une orientation clinique en physiothérapie intégrative, douleur persistante, exercice gradué ou collaborations scientifiques." 
   lang={lang} 
   canonicalPath="/fr/contact"
+  schemaJson={contactSchema}
 >
   <div class="article-detail" style="max-width: 1000px;">
     <span class="hero-subtitle">Contact Direct et Orientation</span>

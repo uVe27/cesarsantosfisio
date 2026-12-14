@@ -65,8 +65,7 @@ const schema = {
           "Terapia Manual Ortopédica"
         ],
         "sameAs": [
-          "https://cesarsantos.me/sobre-mi",
-          "https://es.linkedin.com/in/cesar-santos-fisio"
+          "https://cesarsantos.me/sobre-mi"
         ]
       },
       "publisher": {
@@ -132,7 +131,7 @@ const schemaJson = JSON.stringify(schema);
 
       <!-- Evidence / Authority References -->
       {(article.data.doi || article.data.pubmedUrl) && (
-        <div class="authority-references" style="margin-top: 25px; padding: 15px; background: rgba(51, 99, 103, 0.05); border-left: 3px solid var(--color-secondary); border-radius: 6px;">
+        <div class="authority-references" style="margin-top: 25px;">
           <div style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--color-secondary); letter-spacing: 0.05em; margin-bottom: 6px;">
             Referencia Bibliográfica
           </div>

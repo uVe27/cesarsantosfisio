@@ -4,13 +4,22 @@ import { useTranslations } from '../../utils/i18n';
 
 const lang = 'en';
 const t = useTranslations(lang);
+
+const contactSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact & Clinical Orientation | Cesar Santos",
+  "url": "https://cesarsantos.me/en/contact",
+  "inLanguage": "en-US"
+});
 ---
 
 <Layout 
-  title="Contact & Collaborations" 
-  description="Contact Cesar Santos for keynotes, health questions or scientific communication collaborations." 
+  title="Contact & Clinical Orientation | Cesar Santos" 
+  description="Contact Cesar Santos for clinical guidance on integrative physiotherapy, persistent back pain, therapeutic exercise, or scientific collaborations." 
   lang={lang} 
   canonicalPath="/en/contact"
+  schemaJson={contactSchema}
 >
   <div class="article-detail" style="max-width: 1000px;">
     <span class="hero-subtitle">Direct Contact & Orientation</span>
